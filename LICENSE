@@ -1,0 +1,42 @@
+SOVEREIGN SOURCE LICENSE v1.2
+
+Software: Chelo (offline-first chess companion, engine, neural weights, and web application)
+Copyright (c) 2026 Prasanna. All Rights Reserved.
+Official repository: https://github.com/PrasannaOne/Chelo
+Official playable site: https://chelo.in/ (mirror: https://chelo.pages.dev/)
+
+PREAMBLE
+This is a proprietary, source-available license. It is not an open-source license and does not grant the public the rights normally associated with open-source software. It permits strictly limited personal, educational, and noncommercial study of the Software authored by the Licensor, subject to the conditions and restrictions below. All rights in the Chelo application, C++20/WebAssembly chess engine, trained NNUE neural weight binaries, Bond/Arena adaptation system, Style Mirror, `.chelo` save specification, visual design, and documentation belong exclusively to the Licensor.
+
+1. LIMITED PERSONAL LICENSE
+Subject to strict compliance with this License, Prasanna (the "Licensor") grants you a personal, non-exclusive, non-transferable, non-sublicensable, revocable license to view, download, run, study, and privately modify the Software authored by the Licensor (the "Licensed Material") solely on devices under your direct personal control and solely for personal, educational, and noncommercial purposes. This permission does not extend to third-party materials identified in Section 4.
+
+2. RESTRICTIONS
+Without the Licensor's prior express written permission or a separate written commercial license, you may not, directly or indirectly:
+(a) publish, host, deploy, mirror, embed, frame, redistribute, upload, share, transfer, sublicense, or otherwise make the Licensed Material or any derivative work available to another person or to the public, whether through a website, mobile app, desktop app, repository, package registry, CDN, or any other medium;
+(b) use the Licensed Material or any derivative work for any commercial or revenue-generating activity, including advertising, affiliate links, sponsorships, donations, tips, paid tiers, subscriptions, paywalls, bundled products, or other direct or indirect monetisation;
+(c) provide the Licensed Material, its chess engine, its neural weights, or any derivative work as a hosted service, SaaS product, API, cloud backend, bot service, or managed platform for third parties;
+(d) extract, reuse, repackage, or distribute the trained NNUE weight binaries (`*.bin`), WebAssembly engine binaries (`*.wasm`), opening books, or `.chelo` format tooling outside your permitted private local copy;
+(e) scrape, ingest, distill, submit, or use the Licensed Material, its source code, its neural weights, or its architecture as training, fine-tuning, distillation, evaluation, benchmarking, or operational material for developing or operating AI/ML models or datasets.
+
+Ordinary personal use of a general-purpose AI assistant to help understand or edit your own permitted private local copy is not, by itself, a grant to publish, disclose, or otherwise use the Licensed Material in a manner prohibited by this Section. You remain responsible for any material you submit to third-party services and their terms.
+
+3. RIGHTS RESERVED BY LICENSOR
+All rights not expressly granted are reserved by the Licensor. The Licensor may independently publish, host, distribute, modify, commercialise, monetise, advertise, sell, offer paid subscriptions, mobile apps, or hosted services, and grant other licenses to the Licensed Material—including commercial and enterprise licenses—and may assign or transfer the Licensed Material and these rights to any person or entity. Nothing in this License limits those reserved rights. The public availability of the official playable site (https://chelo.in/ or https://chelo.pages.dev/) or source repository (https://github.com/PrasannaOne/Chelo) is not a general license for others to republish, clone, or operate copies.
+
+4. TRADEMARKS AND THIRD-PARTY MATERIALS
+This License applies only to original code, neural weights, WebAssembly binaries, opening books, `.chelo` save schemas, documentation, tests, tools, and other project material authored by the Licensor. It grants no rights in the name "Chelo", the Licensor's name, or any logos, icons, mascots, or branding. Third-party libraries, public training datasets, tools, platforms, APIs, and services remain subject to their own respective licenses and terms; you are solely responsible for obtaining any permissions they require.
+
+5. TERMINATION
+The permissions granted by this License terminate automatically and immediately if you materially breach any of its conditions. Upon termination, you must cease all use of the Licensed Material and permanently delete all copies in your possession or control. The Licensor may reinstate permission only through an express written authorisation. Termination does not affect rights, remedies, or liabilities that accrued prior to termination.
+
+6. NO WARRANTY; LIMITATION OF LIABILITY
+THE SOFTWARE AND LICENSED MATERIAL ARE PROVIDED "AS IS" AND "AS AVAILABLE", WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, TITLE, AND NON-INFRINGEMENT, TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW. TO THE MAXIMUM EXTENT PERMITTED BY LAW, THE LICENSOR SHALL NOT BE LIABLE FOR ANY INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL, EXEMPLARY, OR PUNITIVE DAMAGES, OR FOR ANY LOSS OF DATA, SAVES, PROFITS, OR GOODWILL, ARISING OUT OF OR RELATING TO THE SOFTWARE OR THIS LICENSE. Nothing in this License excludes liability that cannot lawfully be excluded.
+
+7. PERMISSIONS, GITHUB AND CONTRIBUTIONS
+Any permission outside the limited personal grant in Section 1 must be obtained in advance in a written agreement signed or otherwise expressly authorised in writing by the Licensor. Public availability of a repository, source code, download, or project page does not by itself grant additional rights. Silence is not consent. While the Software is hosted on GitHub, GitHub's Terms of Service give other GitHub users certain limited platform rights, such as viewing and forking the repository within GitHub; this License does not take those platform rights away but grants nothing beyond them. If you submit a contribution, patch, or suggestion to the Licensor for inclusion in the project, you grant the Licensor a perpetual, worldwide, irrevocable, royalty-free license, with the right to sublicense, use, reproduce, modify, adapt, publish, distribute, make available, and commercialise that contribution in any way. You represent that you have the right to grant these permissions and that your contribution does not knowingly violate any third-party rights.
+
+8. GENERAL TERMS
+This License is governed by the laws of India, subject to any mandatory protections or rules that cannot lawfully be excluded. If any provision is held unenforceable, the remaining provisions continue in full force and effect to the extent permitted by law. This License (v1.2) is the entire agreement concerning the Licensed Material's permitted use and supersedes earlier versions for copies distributed with this version. Any amendment or additional permission must be in writing and expressly authorised by the Licensor.
+
+END OF LICENSE
