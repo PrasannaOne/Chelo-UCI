@@ -49,10 +49,13 @@ Standalone **Windows (`x86_64`)** and **Linux (`x86_64`)** UCI binaries for **Cu
 
 | Engine | Model Size | Opponent (200 paired games, 100 ms/move) | Score | Elo Diff (95% CI) | Raw Report |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **Chelo 1.0** | **3.00 MB** | Stockfish `UCI_Elo 2500` | **119W · 69L · 12D (62.5%)** | **+88.7** (+39.0 to +138.5) | [report-gmkb8-vs-sf2500.txt](benchmarks/results/report-gmkb8-vs-sf2500.txt) |
+| **Chelo 1.0** | **3.00 MB** | Stockfish `UCI_Elo 2500` | **107W · 75L · 18D (58.0%)** | **+56.1** (+7.3 to +104.9) | [report-gmkb8-vs-sf2500.txt](benchmarks/results/report-gmkb8-vs-sf2500.txt) |
 | **Chelo 1.0** | **3.00 MB** | Stockfish `UCI_Elo 2400` | **131W · 51L · 18D (70.0%)** | **+147.2** (+94.7 to +199.7) | [report-gmkb8-vs-sf2400.txt](benchmarks/results/report-gmkb8-vs-sf2400.txt) |
-| **CheloM 1.0** | **394 KB** | Stockfish `UCI_Elo 2100` | **104W · 74L · 22D (57.5%)** | **+52.5** (+3.8 to +101.2) | [report-v38-vs-sf2100.txt](benchmarks/results/report-v38-vs-sf2100.txt) |
-| **Chelo 1.0** | **3.00 MB** | **CheloM 1.0** (394 KB) | **168W · 25L · 7D (85.8%)** | **+311.8** (+242.9 to +380.6) | [report-gmkb8-vs-v38.txt](benchmarks/results/report-gmkb8-vs-v38.txt) |
+| **CheloM 1.0** | **394 KB** | Stockfish `UCI_Elo 2100` | **111W · 66L · 23D (61.3%)** | **+79.5** (+30.1 to +129.0) | [report-v38-vs-sf2100.txt](benchmarks/results/report-v38-vs-sf2100.txt) |
+| **Chelo 1.0** | **3.00 MB** | **CheloM 1.0** (394 KB) | **176W · 14L · 10D (90.5%)** | **+391.6** (+309.5 to +473.7) | [report-gmkb8-vs-v38.txt](benchmarks/results/report-gmkb8-vs-v38.txt) |
+
+> *Transparency note:* An earlier 200-game baseline of Chelo 1.0 vs. Stockfish `UCI_Elo 2500` scored 62.5% (+88.7 Elo, 95% CI +39.0 to +138.5); both runs sit within overlapping 95% confidence intervals.
+
 
 ---
 
