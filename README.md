@@ -2,9 +2,9 @@
 
 # Chelo 1.0 & CheloM 1.0 (UCI Chess Engines)
 
-### **Original C++20 NNUE Chess Engines — Self-Contained Windows & Linux UCI Binaries**
+### **Original C++20 NNUE Chess Engines — Windows & Linux UCI Releases**
 
-Built from scratch by solo developer **Prasanna** to power [**Chelo (`chelo.in`)**](https://chelo.in/), an offline-first living chess companion. Both engines ship as self-contained UCI executables with embedded NNUE weights (no external `.bin` file required).
+Built from scratch by solo developer **Prasanna** to power [**Chelo (`chelo.in`)**](https://chelo.in/), an offline-first living chess companion. The release includes the UCI executables and their NNUE model files for desktop chess GUIs and rating-list testing.
 
 <h2><a href="https://github.com/PrasannaOne/Chelo-UCI/releases/tag/v1.0">⬇ Download UCI Binaries (v1.0)</a></h2>
 
@@ -20,21 +20,23 @@ Built from scratch by solo developer **Prasanna** to power [**Chelo (`chelo.in`)
 
 ## Download UCI Engines (Desktop GUIs & CCRL)
 
-Standalone **Windows (`x86_64`)** and **Linux (`x86_64`)** UCI binaries for **CuteChess**, **Arena**, **BanksiaGUI**, **Lucas Chess**, and **CCRL / CEGT** testing are published under [**Releases → `v1.0`**](https://github.com/PrasannaOne/Chelo-UCI/releases/tag/v1.0):
+Standalone **Windows (`x86_64`)** and **Linux (`x86_64`)** UCI releases for **CuteChess**, **Arena**, **BanksiaGUI**, **Lucas Chess**, and **CCRL / CEGT** testing are published under [**Releases → `v1.0`**](https://github.com/PrasannaOne/Chelo-UCI/releases/tag/v1.0).
 
-| Binary | Embedded NNUE | Intended Role |
+| Engine | NNUE Model | Intended Role |
 | :--- | :--- | :--- |
-| **`Chelo 1.0`** (`Chelo-1.0-win64.zip` / `linux-x64.zip`) | **3.00 MB** (King-Bucket NNUE) | Flagship standalone UCI engine for desktop GUIs & rating lists |
-| **`CheloM 1.0`** (`CheloM-1.0-win64.zip` / `linux-x64.zip`) | **394 KB** (Compact NNUE) | Ultra-compact engine also compiled to WebAssembly (`chelo.wasm`) for instant offline mobile/browser play |
+| **`Chelo 1.0`** (`Chelo-1.0-win64.zip` / `linux-x64.zip`) | **3.00 MB** (`dual-nnue-gm-kb8.bin`, King-Bucket NNUE) | Flagship engine for desktop GUIs and rating lists |
+| **`CheloM 1.0`** (`CheloM-1.0-win64.zip` / `linux-x64.zip`) | **394 KB** (`dual-nnue-v38-256.bin`, Compact NNUE) | Compact engine also compiled to WebAssembly (`chelo.wasm`) for offline mobile/browser play |
+
+**Model files:** Keep the release's `models/` directory alongside the engine executable. The engine loads its NNUE model from that directory. The optional `kpk-wdl.bin` file provides the KPK WDL bitbase.
 
 ---
 
 ## Origin, Architecture & Verification
 
-* **Original Engine:** Written from scratch in C++20 (not a Stockfish or third-party engine derivative). Native C++20 and browser WebAssembly builds share bit-identical move generation and search logic.
-* **Self-Contained NNUE:** Neural weights are compiled directly into each binary—just register the executable in any UCI GUI and play.
-* **Search & Pruning:** Negamax alpha-beta search up to **depth 32** with quiescence search, transposition table, move ordering, and full FIDE draw handling (threefold/fivefold repetition, 50/75-move rule, insufficient material).
-* **Supported UCI Options:** `Hash`, `Threads`, `UCI_LimitStrength`, `UCI_Elo`, `Move Overhead`.
+* **Original Engine:** Written from scratch in C++20, not a Stockfish or third-party engine derivative. Native C++20 and browser WebAssembly builds share the engine's move-generation and search implementation.
+* **NNUE Evaluation:** Uses the supplied external NNUE model files in `models/`. The release includes the 3.00 MB King-Bucket model and the 394 KB compact model; the engine can also use the optional KPK WDL bitbase.
+* **Search & Pruning:** Iterative-deepening negamax alpha-beta search with quiescence search, transposition table, move ordering, and full FIDE draw handling (threefold/fivefold repetition, 50/75-move rule, and insufficient material).
+* **Supported UCI Options:** `Hash` (1–256 MB), `Threads` (single-threaded), `Move Overhead`, `Bond_LoRA`, `Arena_LoRA`, and `Clear Hash`.
 * **Perft Verification:** Move generator verified against standard perft suites:
   * **Startpos:** depth 1 = `20`, depth 2 = `400`, depth 3 = `8,902`, depth 4 = `197,281`
   * **Kiwipete:** depth 1 = `48`, depth 2 = `2,039`, depth 3 = `97,862`
@@ -45,7 +47,7 @@ Standalone **Windows (`x86_64`)** and **Linux (`x86_64`)** UCI binaries for **Cu
 ## Paired UCI Gauntlet Benchmarks
 
 > **200-Game Colour-Swapped Paired Gauntlets** (100 opening pairs, 100 ms/move, single core, GitHub Actions `ubuntu-latest`).
-> *Note: `UCI_Elo`-limited Stockfish gauntlets are provided as reproducible baseline tests rather than formal CCRL pool ratings—testers are encouraged to run the published binaries directly in their own gauntlets and rating pools.*
+> *Note: Stockfish opponents are tested with `UCI_Elo` limits as reproducible baseline comparisons, not as formal CCRL pool ratings. Testers are encouraged to run the published releases directly in their own gauntlets and rating pools.*
 
 | Engine | Model Size | Opponent (200 paired games, 100 ms/move) | Score | Elo Diff (95% CI) | Raw Report |
 | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -56,12 +58,11 @@ Standalone **Windows (`x86_64`)** and **Linux (`x86_64`)** UCI binaries for **Cu
 
 > *Transparency note:* An earlier 200-game baseline of Chelo 1.0 vs. Stockfish `UCI_Elo 2500` scored 62.5% (+88.7 Elo, 95% CI +39.0 to +138.5); both runs sit within overlapping 95% confidence intervals.
 
-
 ---
 
 ## About the Chelo Companion App (`chelo.in`)
 
-`Chelo 1.0` and `CheloM 1.0` were built to power [**Chelo**](https://chelo.in/)—a zero-ad, offline-first chess companion PWA & Android app (~5 MB total with offline engine, 18,000 puzzles, and 2,439 openings) that starts at 200 Elo and grows with you across sparring, offline Game Review, Puzzles, Study Lab, and Live WebRTC PvP.
+`Chelo 1.0` and `CheloM 1.0` were built to power [**Chelo**](https://chelo.in/) — a zero-ad, offline-first chess companion PWA and Android app (~5 MB total with offline engine, 18,000 puzzles, and 2,439 openings) that starts at 200 Elo and grows with you across sparring, offline Game Review, Puzzles, Study Lab, and Live WebRTC PvP.
 
 <div align="center">
 <img src="docs/screenshots/chelo-screenshots.jpg" alt="Chelo App Screenshots — Main Board, Companion Personality, Offline Review, 18,000 Puzzles, 2,439 Openings, and Settings" width="820" />
