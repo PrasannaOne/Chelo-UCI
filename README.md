@@ -27,7 +27,7 @@ Standalone **Windows (`x86_64`)** and **Linux (`x86_64`)** UCI releases for **Cu
 | **`Chelo 1.0`** (`Chelo-1.0-win64.zip` / `linux-x64.zip`) | **3.00 MB** (`dual-nnue-gm-kb8.bin`, King-Bucket NNUE) | Flagship engine for desktop GUIs and rating lists |
 | **`CheloM 1.0`** (`CheloM-1.0-win64.zip` / `linux-x64.zip`) | **394 KB** (`dual-nnue-v38-256.bin`, Compact NNUE) | Compact engine also compiled to WebAssembly (`chelo.wasm`) for offline mobile/browser play |
 
-**Model files:** Keep the release's `models/` directory alongside the engine executable. The engine loads its NNUE model from that directory. The optional `kpk-wdl.bin` file provides the KPK WDL bitbase.
+**Model files:** Keep the release's `models/` directory beside the engine executable. Model lookup is relative to the executable's actual location, not the GUI's working directory. `chelo` / `chelo.exe` loads the 3.00 MB King-Bucket model; `cheloM` / `cheloM.exe` loads the 394 KB compact model. The optional `kpk-wdl.bin` is loaded from the same directory. If the required NNUE file is missing, truncated, the wrong size, or has an invalid header, the engine exits with an error instead of silently running without NNUE. The UCI handshake reports the loaded model size and path.
 
 ---
 

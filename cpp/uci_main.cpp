@@ -10,6 +10,16 @@
 #include <chrono>
 #include <algorithm>
 #include <cstdint>
+#include <filesystem>
+#include <system_error>
+#include <cctype>
+#ifdef _WIN32
+#define NOMINMAX
+#include <windows.h>
+#else
+#include <unistd.h>
+#include <limits.h>
+#endif
 
 extern "C" u64 chelo_host_now_ms(){
  return (u64)std::chrono::duration_cast<std::chrono::milliseconds>(
@@ -17,13 +27,55 @@ extern "C" u64 chelo_host_now_ms(){
 }
 
 using namespace chelo;
+namespace fs = std::filesystem;
 static Engine engine;
+
+static fs::path executablePath(const char* argv0) {
+#ifdef _WIN32
+ wchar_t buffer[32768];
+ DWORD n=GetModuleFileNameW(nullptr,buffer,(DWORD)(sizeof(buffer)/sizeof(buffer[0])));
+ if(n>0 && n<(sizeof(buffer)/sizeof(buffer[0]))) return fs::path(std::wstring(buffer,n));
+#else
+ char buffer[PATH_MAX+1];
+ ssize_t n=readlink("/proc/self/exe",buffer,PATH_MAX);
+ if(n>0){buffer[n]='\0';return fs::path(buffer);}
+#endif
+ std::error_code ec;
+ fs::path fallback=fs::absolute(fs::path(argv0?argv0:""),ec);
+ return ec?fs::path(argv0?argv0:""):fallback;
+}
+static std::string lowerName(std::string s) {
+ for(char& c:s)c=(char)std::tolower((unsigned char)c);
+ return s;
+}
+static bool readModelCandidate(const fs::path& path,u8* out,u32& bytes) {
+ std::error_code ec;
+ const auto size=fs::file_size(path,ec);
+ if(ec || (size!=394776 && size!=3147288)) return false;
+ std::ifstream f(path,std::ios::binary);
+ if(!f)return false;
+ f.read((char*)out,(std::streamsize)size);
+ if(!f || (u64)f.gcount()!=size) return false;
+ bytes=(u32)size;
+ return true;
+}
+static bool tryModel(const fs::path& path,u8* data,u32& bytes) {
+ u32 candidateBytes=0;
+ if(!readModelCandidate(path,data,candidateBytes)) return false;
+ if(!engine.loadModel(data,candidateBytes)) return false;
+ bytes=candidateBytes;
+ return true;
+}
 static constexpr const char* START_FEN="rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1";
 static u32 moveOverheadMs=30;
 
-static bool loadFile(const char* path,u8* out,u32 expected){
+static bool loadFile(const fs::path& path,u8* out,u32 expected){
+ std::error_code ec;
+ const auto size=fs::file_size(path,ec);
+ if(ec || size!=expected)return false;
  std::ifstream f(path,std::ios::binary);if(!f)return false;
- f.read((char*)out,expected);return (u32)f.gcount()==expected;
+ f.read((char*)out,expected);
+ return f && (u32)f.gcount()==expected;
 }
 static u64 number(const std::string& s,u64 fallback=0){
  if(s.empty()||s[0]=='-'||s[0]=='+')return fallback;
@@ -101,32 +153,68 @@ static void doGo(const std::vector<std::string>& t){
 }
 
 int main(int argc,char**argv){
- static u8 model[3147288]; u8 kpk[24576];const char* modelPath="models/dual-nnue-v38-256.bin";
+ static u8 model[3147288];
+ u8 kpk[24576];
  bool verifyMode=false;
- for(int i=1;i<argc;i++){if(std::strcmp(argv[i],"--verify")==0)verifyMode=true;else modelPath=argv[i];}
+ std::string explicitModel;
+ for(int i=1;i<argc;i++){
+  if(std::strcmp(argv[i],"--verify")==0)verifyMode=true;
+  else if(explicitModel.empty())explicitModel=argv[i];
+  else {std::cerr<<"error: unexpected argument "<<argv[i]<<"\n";return 2;}
+ }
+ const fs::path exe=executablePath(argc>0?argv[0]:nullptr);
+ const fs::path exeDir=exe.parent_path();
+ const std::string exeName=lowerName(exe.filename().string());
+ const bool preferCompact=(exeName.find("chelom")!=std::string::npos);
+ const fs::path compactPath=exeDir/"models"/"dual-nnue-v38-256.bin";
+ const fs::path flagshipPath=exeDir/"models"/"dual-nnue-gm-kb8.bin";
  u32 modelSize=0;
- {auto tryLoad=[&](const char* p){std::ifstream f(p,std::ios::binary|std::ios::ate);if(!f)return false;auto sz=f.tellg();if(sz==394776||sz==3147288){modelSize=(u32)sz;f.seekg(0);f.read((char*)model,modelSize);return true;}return false;};if(!tryLoad(modelPath))tryLoad("models/dual-nnue-gm-kb8.bin");}
- const bool modelLoaded=modelSize>0&&engine.loadModel(model,modelSize);
- if(loadFile("models/kpk-wdl.bin",kpk,24576))engine.loadKpk(kpk,24576);
+ bool modelLoaded=false;
+ fs::path loadedModel;
+ if(!explicitModel.empty()){
+  fs::path requested(explicitModel);
+  if(requested.is_relative()){
+   std::error_code ec;
+   fs::path absolute=fs::absolute(requested,ec);
+   if(!ec)requested=absolute;
+  }
+  modelLoaded=tryModel(requested,model,modelSize);
+  if(modelLoaded)loadedModel=requested;
+ }else{
+  const fs::path expected=preferCompact?compactPath:flagshipPath;
+  modelLoaded=tryModel(expected,model,modelSize);
+  if(modelLoaded)loadedModel=expected;
+ }
+ const fs::path kpkPath=exeDir/"models"/"kpk-wdl.bin";
+ const bool kpkLoaded=loadFile(kpkPath,kpk,24576)&&engine.loadKpk(kpk,24576);
+ if(!modelLoaded){
+  const std::string message="ERROR: the required Chelo NNUE model could not be loaded; check the model file beside the executable in models/ (or provide an explicit model path)";
+  std::cerr<<message<<"\n";
+  std::cout<<"info string "<<message<<"\n"<<std::flush;
+  return 2;
+ }
+ const char* engineName=modelSize==3147288?"Chelo 1.0":"CheloM 1.0";
  if(verifyMode){
   bool a=engine.setFen(START_FEN);u64 p1=engine.perft(4);
   engine.setFen("r3k2r/p1ppqpb1/bn2pnp1/3PN3/1p2P3/2N2Q1p/PPPBBPPP/R3K2R w KQkq - 0 1");u64 p2=engine.perft(3);
   bool attack=engine.verifyAttackParity(256),see=engine.verifySeeParity(192),special=engine.verifySpecialTransitions();
-  bool acc=modelLoaded&&engine.verifyIncremental(64),hash=engine.verifyHash();
-  std::cout<<"startpos_perft4="<<p1<<"\nkiwipete_perft3="<<p2
+  bool acc=engine.verifyIncremental(64),hash=engine.verifyHash();
+  std::cout<<"engine_name="<<engineName<<"\nmodel_bytes="<<modelSize
+           <<"\nmodel_path="<<loadedModel.string()<<"\nkpk_loaded="<<(kpkLoaded?"YES":"NO")
+           <<"\nstartpos_perft4="<<p1<<"\nkiwipete_perft3="<<p2
            <<"\nattack_parity="<<(attack?"PASS":"FAIL")<<"\nsee_parity="<<(see?"PASS":"FAIL")
            <<"\nspecial_transitions="<<(special?"PASS":"FAIL")<<"\nincremental_nnue="<<(acc?"PASS":"FAIL")
            <<"\nzobrist_roundtrip="<<(hash?"PASS":"FAIL")<<"\n";
   bool ok=a&&p1==197281&&p2==97862&&attack&&see&&special&&acc&&hash;
   std::cout<<(ok?"CHELO_ENGINE_VERIFY_OK":"CHELO_ENGINE_VERIFY_FAILED")<<"\n";return ok?0:2;
  }
- if(!modelLoaded)std::cerr<<"info string warning: V37 model not loaded; NNUE evaluation disabled\n";
  std::string line;
  while(std::getline(std::cin,line)){
   if(!line.empty()&&line.back()=='\r')line.pop_back();
   auto t=split(line);if(t.empty())continue;
   if(t[0]=="uci"){
-   std::cout<<"id name "<<(modelSize==3147288?"Chelo 1.0":"CheloM 1.0")<<"\nid author Prasanna\n"
+   std::cout<<"id name "<<engineName<<"\nid author Prasanna\n"
+            <<"info string NNUE loaded bytes "<<modelSize<<" path "<<loadedModel.string()<<"\n"
             <<"option name Hash type spin default 16 min 1 max 256\n"
             <<"option name Threads type spin default 1 min 1 max 1\n"
             <<"option name Move Overhead type spin default 30 min 0 max 1000\n"
@@ -144,7 +232,7 @@ int main(int argc,char**argv){
     else if((name=="Bond_LoRA"||name=="Arena_LoRA")&&v!=std::string::npos){
      const bool arena=name=="Arena_LoRA";u8 adapter[1030];const u32 bytes=arena?1030:517;
      const std::string file=line.substr(v+7);
-     if(loadFile(file.c_str(),adapter,bytes))std::cout<<"info string adapter "<<(engine.setAdapter(arena?1:0,adapter,bytes)?"loaded":"rejected")<<"\n";
+     if(loadFile(fs::path(file),adapter,bytes))std::cout<<"info string adapter "<<(engine.setAdapter(arena?1:0,adapter,bytes)?"loaded":"rejected")<<"\n";
      else std::cout<<"info string adapter file unavailable\n";
     }
    }
