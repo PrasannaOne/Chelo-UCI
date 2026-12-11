@@ -3,7 +3,7 @@ CHELO-UCI FREEWARE BINARY & RATING-LIST LICENSE v1.0
 Software: Chelo 1.0 & CheloM 1.0 (Standalone UCI Chess Engines)
 Copyright (c) 2026 Prasanna. All Rights Reserved.
 Official UCI repository: https://github.com/PrasannaOne/Chelo-UCI
-Official companion app: https://chelo.in/ (mirror: https://chelo.pages.dev/)
+Official companion app: https://chelo.in/
 
 1. FREEWARE & RATING-LIST TESTING GRANT
 Subject to this License, Prasanna (the "Author") grants you a worldwide, royalty-free, non-exclusive license to:
@@ -25,4 +25,4 @@ The Chelo engine, embedded NNUE weights, and Chelo web/mobile companion applicat
 THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, OR NON-INFRINGEMENT. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER LIABILITY ARISING FROM OR IN CONNECTION WITH THE SOFTWARE OR ITS USE.
 
 5. GOVERNING LAW
-This License is governed by the laws of India. For commercial licensing or inquiries, contact PrasannaOneRV@gmail.com.
+This License is governed by the laws of India. For commercial licensing or inquiries, contact support@chelo.in.
