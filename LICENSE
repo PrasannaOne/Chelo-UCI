@@ -1,6 +1,6 @@
 CHELO-UCI FREEWARE & RATING-LIST LICENSE v1.0
 
-Software: Chelo 1.0 & CheloM 1.0 (Standalone UCI Chess Engines, Source & Models)
+Software: Chelo 1.0.1 & CheloM 1.0.1 (Standalone UCI Chess Engines, Source & Models)
 Copyright (c) 2026 Prasanna Venkatachalam. All Rights Reserved.
 Official UCI repository: https://github.com/PrasannaOne/Chelo-UCI
 Official companion app: https://chelo.in/
@@ -8,7 +8,7 @@ Official companion app: https://chelo.in/
 1. FREEWARE, VERIFICATION & RATING-LIST GRANT
 Subject to this License, Prasanna Venkatachalam (the "Author") grants you a
 worldwide, royalty-free, non-exclusive, non-transferable license to:
-(a) download, install, and run the unmodified Chelo 1.0 and CheloM 1.0 UCI
+(a) download, install, and run the unmodified Chelo 1.0.1 and CheloM 1.0.1 UCI
     release binaries for personal play, chess analysis, and computer-chess
     tournaments;
 (b) inspect the published source code in this repository for transparency and

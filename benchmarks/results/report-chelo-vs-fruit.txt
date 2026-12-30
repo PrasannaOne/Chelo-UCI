@@ -1,0 +1,506 @@
+====================================================
+Chelo 1.0.1 (3 MB) vs Fruit 2.1 (Unhandicapped)
+Games: 200 (100 paired rounds) | TC: 10+0.1 | Concurrency: 2
+Runner: Linux 7.0.0-1020-azure x86_64 | CPU: 2 cores
+====================================================
+Started game 2 of 200 (Fruit-2.1 vs Chelo-1.0.1)
+Started game 1 of 200 (Chelo-1.0.1 vs Fruit-2.1)
+Finished game 2 (Fruit-2.1 vs Chelo-1.0.1): 1-0 {White wins by adjudication}
+Started game 3 of 200 (Chelo-1.0.1 vs Fruit-2.1)
+Finished game 1 (Chelo-1.0.1 vs Fruit-2.1): 1-0 {White wins by adjudication}
+Started game 4 of 200 (Fruit-2.1 vs Chelo-1.0.1)
+Finished game 3 (Chelo-1.0.1 vs Fruit-2.1): 1-0 {White wins by adjudication}
+Started game 5 of 200 (Chelo-1.0.1 vs Fruit-2.1)
+Finished game 4 (Fruit-2.1 vs Chelo-1.0.1): 1-0 {White wins by adjudication}
+Started game 6 of 200 (Fruit-2.1 vs Chelo-1.0.1)
+Finished game 5 (Chelo-1.0.1 vs Fruit-2.1): 1-0 {White wins by adjudication}
+Started game 7 of 200 (Chelo-1.0.1 vs Fruit-2.1)
+Finished game 7 (Chelo-1.0.1 vs Fruit-2.1): 1-0 {White wins by adjudication}
+Started game 8 of 200 (Fruit-2.1 vs Chelo-1.0.1)
+Finished game 6 (Fruit-2.1 vs Chelo-1.0.1): 0-1 {Black wins by adjudication}
+Started game 9 of 200 (Chelo-1.0.1 vs Fruit-2.1)
+Finished game 8 (Fruit-2.1 vs Chelo-1.0.1): 0-1 {Black wins by adjudication}
+Started game 10 of 200 (Fruit-2.1 vs Chelo-1.0.1)
+Finished game 9 (Chelo-1.0.1 vs Fruit-2.1): 0-1 {Black mates}
+Started game 11 of 200 (Chelo-1.0.1 vs Fruit-2.1)
+Finished game 10 (Fruit-2.1 vs Chelo-1.0.1): 1-0 {White wins by adjudication}
+Started game 12 of 200 (Fruit-2.1 vs Chelo-1.0.1)
+Finished game 11 (Chelo-1.0.1 vs Fruit-2.1): 1-0 {White wins by adjudication}
+Started game 13 of 200 (Chelo-1.0.1 vs Fruit-2.1)
+Finished game 12 (Fruit-2.1 vs Chelo-1.0.1): 0-1 {Black wins by adjudication}
+Started game 14 of 200 (Fruit-2.1 vs Chelo-1.0.1)
+Finished game 13 (Chelo-1.0.1 vs Fruit-2.1): 0-1 {Black wins by adjudication}
+Started game 15 of 200 (Chelo-1.0.1 vs Fruit-2.1)
+Finished game 15 (Chelo-1.0.1 vs Fruit-2.1): 1-0 {White wins by adjudication}
+Started game 16 of 200 (Fruit-2.1 vs Chelo-1.0.1)
+Finished game 14 (Fruit-2.1 vs Chelo-1.0.1): 1-0 {White wins by adjudication}
+Started game 17 of 200 (Chelo-1.0.1 vs Fruit-2.1)
+Finished game 16 (Fruit-2.1 vs Chelo-1.0.1): 1-0 {White wins by adjudication}
+Started game 18 of 200 (Fruit-2.1 vs Chelo-1.0.1)
+Finished game 17 (Chelo-1.0.1 vs Fruit-2.1): 0-1 {Black wins by adjudication}
+Started game 19 of 200 (Chelo-1.0.1 vs Fruit-2.1)
+Finished game 18 (Fruit-2.1 vs Chelo-1.0.1): 0-1 {Black wins by adjudication}
+Started game 20 of 200 (Fruit-2.1 vs Chelo-1.0.1)
+Finished game 20 (Fruit-2.1 vs Chelo-1.0.1): 0-1 {Black wins by adjudication}
+Started game 21 of 200 (Chelo-1.0.1 vs Fruit-2.1)
+Finished game 19 (Chelo-1.0.1 vs Fruit-2.1): 0-1 {Black wins by adjudication}
+--------------------------------------------------
+Results of Chelo-1.0.1 vs Fruit-2.1 (10+0.1, 1t - NULL, 16MB, openings.epd):
+Elo: 34.86 +/- 163.76, nElo: 35.10 +/- 152.27
+LOS: 67.43 %, DrawRatio: 50.00 %, PairsRatio: 1.50
+Games: 20, Wins: 11, Losses: 9, Draws: 0, Points: 11.0 (55.00 %)
+Ptnml(0-2): [2, 0, 5, 0, 3], WL/DD Ratio: inf
+--------------------------------------------------
+Started game 22 of 200 (Fruit-2.1 vs Chelo-1.0.1)
+Finished game 21 (Chelo-1.0.1 vs Fruit-2.1): 0-1 {Black wins by adjudication}
+Started game 23 of 200 (Chelo-1.0.1 vs Fruit-2.1)
+Finished game 22 (Fruit-2.1 vs Chelo-1.0.1): 0-1 {Black wins by adjudication}
+Started game 24 of 200 (Fruit-2.1 vs Chelo-1.0.1)
+Finished game 24 (Fruit-2.1 vs Chelo-1.0.1): 0-1 {Black wins by adjudication}
+Started game 25 of 200 (Chelo-1.0.1 vs Fruit-2.1)
+Finished game 23 (Chelo-1.0.1 vs Fruit-2.1): 0-1 {Black wins by adjudication}
+Started game 26 of 200 (Fruit-2.1 vs Chelo-1.0.1)
+Finished game 25 (Chelo-1.0.1 vs Fruit-2.1): 0-1 {Black wins by adjudication}
+Started game 27 of 200 (Chelo-1.0.1 vs Fruit-2.1)
+Finished game 26 (Fruit-2.1 vs Chelo-1.0.1): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 28 of 200 (Fruit-2.1 vs Chelo-1.0.1)
+Finished game 28 (Fruit-2.1 vs Chelo-1.0.1): 1-0 {White wins by adjudication}
+Started game 29 of 200 (Chelo-1.0.1 vs Fruit-2.1)
+Finished game 27 (Chelo-1.0.1 vs Fruit-2.1): 0-1 {Black wins by adjudication}
+Started game 30 of 200 (Fruit-2.1 vs Chelo-1.0.1)
+Finished game 29 (Chelo-1.0.1 vs Fruit-2.1): 0-1 {Black wins by adjudication}
+Started game 31 of 200 (Chelo-1.0.1 vs Fruit-2.1)
+Finished game 30 (Fruit-2.1 vs Chelo-1.0.1): 1-0 {White mates}
+Started game 32 of 200 (Fruit-2.1 vs Chelo-1.0.1)
+Finished game 32 (Fruit-2.1 vs Chelo-1.0.1): 1-0 {White wins by adjudication}
+Started game 33 of 200 (Chelo-1.0.1 vs Fruit-2.1)
+Finished game 31 (Chelo-1.0.1 vs Fruit-2.1): 1-0 {White wins by adjudication}
+Started game 34 of 200 (Fruit-2.1 vs Chelo-1.0.1)
+Finished game 33 (Chelo-1.0.1 vs Fruit-2.1): 1-0 {White wins by adjudication}
+Started game 35 of 200 (Chelo-1.0.1 vs Fruit-2.1)
+Finished game 35 (Chelo-1.0.1 vs Fruit-2.1): 1-0 {White wins by adjudication}
+Started game 36 of 200 (Fruit-2.1 vs Chelo-1.0.1)
+Finished game 34 (Fruit-2.1 vs Chelo-1.0.1): 1/2-1/2 {Draw by fifty moves rule}
+Started game 37 of 200 (Chelo-1.0.1 vs Fruit-2.1)
+Finished game 36 (Fruit-2.1 vs Chelo-1.0.1): 1-0 {White wins by adjudication}
+Started game 38 of 200 (Fruit-2.1 vs Chelo-1.0.1)
+Finished game 37 (Chelo-1.0.1 vs Fruit-2.1): 0-1 {Black wins by adjudication}
+Started game 39 of 200 (Chelo-1.0.1 vs Fruit-2.1)
+Finished game 39 (Chelo-1.0.1 vs Fruit-2.1): 0-1 {Black wins by adjudication}
+Started game 40 of 200 (Fruit-2.1 vs Chelo-1.0.1)
+Finished game 38 (Fruit-2.1 vs Chelo-1.0.1): 1-0 {White wins by adjudication}
+Started game 41 of 200 (Chelo-1.0.1 vs Fruit-2.1)
+board_init_list(): illegal position
+Warning; Engine Fruit-2.1 is not responsive
+Warning; Engine Fruit-2.1 is not responsive
+Finished game 41 (Chelo-1.0.1 vs Fruit-2.1): 1-0 {Black disconnects}
+Started game 42 of 200 (Fruit-2.1 vs Chelo-1.0.1)
+board_init_list(): illegal position
+Warning; Engine Fruit-2.1 is not responsive
+Warning; Engine Fruit-2.1 is not responsive
+Finished game 42 (Fruit-2.1 vs Chelo-1.0.1): 0-1 {White disconnects}
+Started game 43 of 200 (Chelo-1.0.1 vs Fruit-2.1)
+Finished game 40 (Fruit-2.1 vs Chelo-1.0.1): 1/2-1/2 {Draw by 3-fold repetition}
+--------------------------------------------------
+Results of Chelo-1.0.1 vs Fruit-2.1 (10+0.1, 1t - NULL, 16MB, openings.epd):
+Elo: -24.86 +/- 104.28, nElo: -25.90 +/- 105.07
+LOS: 31.45 %, DrawRatio: 42.86 %, PairsRatio: 0.71
+Games: 42, Wins: 18, Losses: 21, Draws: 3, Points: 19.5 (46.43 %)
+Ptnml(0-2): [5, 2, 9, 1, 4], WL/DD Ratio: inf
+--------------------------------------------------
+Started game 44 of 200 (Fruit-2.1 vs Chelo-1.0.1)
+Finished game 43 (Chelo-1.0.1 vs Fruit-2.1): 1/2-1/2 {Draw by insufficient mating material}
+Started game 45 of 200 (Chelo-1.0.1 vs Fruit-2.1)
+Finished game 44 (Fruit-2.1 vs Chelo-1.0.1): 1-0 {White wins by adjudication}
+Started game 46 of 200 (Fruit-2.1 vs Chelo-1.0.1)
+Finished game 45 (Chelo-1.0.1 vs Fruit-2.1): 1-0 {White wins by adjudication}
+Started game 47 of 200 (Chelo-1.0.1 vs Fruit-2.1)
+Finished game 46 (Fruit-2.1 vs Chelo-1.0.1): 1-0 {White wins by adjudication}
+Started game 48 of 200 (Fruit-2.1 vs Chelo-1.0.1)
+Finished game 47 (Chelo-1.0.1 vs Fruit-2.1): 0-1 {Black wins by adjudication}
+Started game 49 of 200 (Chelo-1.0.1 vs Fruit-2.1)
+Finished game 48 (Fruit-2.1 vs Chelo-1.0.1): 1-0 {White wins by adjudication}
+Started game 50 of 200 (Fruit-2.1 vs Chelo-1.0.1)
+Finished game 49 (Chelo-1.0.1 vs Fruit-2.1): 0-1 {Black wins by adjudication}
+Started game 51 of 200 (Chelo-1.0.1 vs Fruit-2.1)
+Finished game 50 (Fruit-2.1 vs Chelo-1.0.1): 1-0 {White wins by adjudication}
+Started game 52 of 200 (Fruit-2.1 vs Chelo-1.0.1)
+Finished game 51 (Chelo-1.0.1 vs Fruit-2.1): 0-1 {Black wins by adjudication}
+Started game 53 of 200 (Chelo-1.0.1 vs Fruit-2.1)
+Finished game 53 (Chelo-1.0.1 vs Fruit-2.1): 0-1 {Black wins by adjudication}
+Started game 54 of 200 (Fruit-2.1 vs Chelo-1.0.1)
+Finished game 52 (Fruit-2.1 vs Chelo-1.0.1): 1-0 {White wins by adjudication}
+Started game 55 of 200 (Chelo-1.0.1 vs Fruit-2.1)
+Finished game 55 (Chelo-1.0.1 vs Fruit-2.1): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 56 of 200 (Fruit-2.1 vs Chelo-1.0.1)
+Finished game 54 (Fruit-2.1 vs Chelo-1.0.1): 0-1 {Black wins by adjudication}
+Started game 57 of 200 (Chelo-1.0.1 vs Fruit-2.1)
+Finished game 57 (Chelo-1.0.1 vs Fruit-2.1): 1-0 {White wins by adjudication}
+Started game 58 of 200 (Fruit-2.1 vs Chelo-1.0.1)
+Finished game 56 (Fruit-2.1 vs Chelo-1.0.1): 0-1 {Black wins by adjudication}
+Started game 59 of 200 (Chelo-1.0.1 vs Fruit-2.1)
+Finished game 58 (Fruit-2.1 vs Chelo-1.0.1): 0-1 {Black wins by adjudication}
+Started game 60 of 200 (Fruit-2.1 vs Chelo-1.0.1)
+Finished game 59 (Chelo-1.0.1 vs Fruit-2.1): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 61 of 200 (Chelo-1.0.1 vs Fruit-2.1)
+Finished game 60 (Fruit-2.1 vs Chelo-1.0.1): 0-1 {Black wins by adjudication}
+--------------------------------------------------
+Results of Chelo-1.0.1 vs Fruit-2.1 (10+0.1, 1t - NULL, 16MB, openings.epd):
+Elo: -34.86 +/- 88.31, nElo: -35.71 +/- 87.91
+LOS: 21.30 %, DrawRatio: 36.67 %, PairsRatio: 0.73
+Games: 60, Wins: 24, Losses: 30, Draws: 6, Points: 27.0 (45.00 %)
+Ptnml(0-2): [8, 3, 11, 3, 5], WL/DD Ratio: inf
+--------------------------------------------------
+Started game 62 of 200 (Fruit-2.1 vs Chelo-1.0.1)
+Finished game 61 (Chelo-1.0.1 vs Fruit-2.1): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 63 of 200 (Chelo-1.0.1 vs Fruit-2.1)
+Finished game 62 (Fruit-2.1 vs Chelo-1.0.1): 0-1 {Black wins by adjudication}
+Started game 64 of 200 (Fruit-2.1 vs Chelo-1.0.1)
+Finished game 64 (Fruit-2.1 vs Chelo-1.0.1): 1-0 {White wins by adjudication}
+Started game 65 of 200 (Chelo-1.0.1 vs Fruit-2.1)
+Finished game 63 (Chelo-1.0.1 vs Fruit-2.1): 0-1 {Black wins by adjudication}
+Started game 66 of 200 (Fruit-2.1 vs Chelo-1.0.1)
+Finished game 65 (Chelo-1.0.1 vs Fruit-2.1): 1-0 {White wins by adjudication}
+Started game 67 of 200 (Chelo-1.0.1 vs Fruit-2.1)
+Finished game 66 (Fruit-2.1 vs Chelo-1.0.1): 0-1 {Black wins by adjudication}
+Started game 68 of 200 (Fruit-2.1 vs Chelo-1.0.1)
+Finished game 67 (Chelo-1.0.1 vs Fruit-2.1): 1-0 {White wins by adjudication}
+Started game 69 of 200 (Chelo-1.0.1 vs Fruit-2.1)
+Finished game 68 (Fruit-2.1 vs Chelo-1.0.1): 1/2-1/2 {Draw by insufficient mating material}
+Started game 70 of 200 (Fruit-2.1 vs Chelo-1.0.1)
+Finished game 69 (Chelo-1.0.1 vs Fruit-2.1): 1-0 {White wins by adjudication}
+Started game 71 of 200 (Chelo-1.0.1 vs Fruit-2.1)
+Finished game 70 (Fruit-2.1 vs Chelo-1.0.1): 1-0 {White wins by adjudication}
+Started game 72 of 200 (Fruit-2.1 vs Chelo-1.0.1)
+Finished game 71 (Chelo-1.0.1 vs Fruit-2.1): 0-1 {Black wins by adjudication}
+Started game 73 of 200 (Chelo-1.0.1 vs Fruit-2.1)
+Finished game 73 (Chelo-1.0.1 vs Fruit-2.1): 0-1 {Black wins by adjudication}
+Started game 74 of 200 (Fruit-2.1 vs Chelo-1.0.1)
+Finished game 72 (Fruit-2.1 vs Chelo-1.0.1): 0-1 {Black wins by adjudication}
+Started game 75 of 200 (Chelo-1.0.1 vs Fruit-2.1)
+Finished game 74 (Fruit-2.1 vs Chelo-1.0.1): 1-0 {White wins by adjudication}
+Started game 76 of 200 (Fruit-2.1 vs Chelo-1.0.1)
+Finished game 75 (Chelo-1.0.1 vs Fruit-2.1): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 77 of 200 (Chelo-1.0.1 vs Fruit-2.1)
+Finished game 77 (Chelo-1.0.1 vs Fruit-2.1): 0-1 {Black wins by adjudication}
+Started game 78 of 200 (Fruit-2.1 vs Chelo-1.0.1)
+Finished game 76 (Fruit-2.1 vs Chelo-1.0.1): 1-0 {White wins by adjudication}
+Started game 79 of 200 (Chelo-1.0.1 vs Fruit-2.1)
+Finished game 78 (Fruit-2.1 vs Chelo-1.0.1): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 80 of 200 (Fruit-2.1 vs Chelo-1.0.1)
+Finished game 79 (Chelo-1.0.1 vs Fruit-2.1): 0-1 {Black wins by adjudication}
+Started game 81 of 200 (Chelo-1.0.1 vs Fruit-2.1)
+Finished game 81 (Chelo-1.0.1 vs Fruit-2.1): 1-0 {White wins by adjudication}
+Started game 82 of 200 (Fruit-2.1 vs Chelo-1.0.1)
+Finished game 80 (Fruit-2.1 vs Chelo-1.0.1): 0-1 {Black wins by adjudication}
+--------------------------------------------------
+Results of Chelo-1.0.1 vs Fruit-2.1 (10+0.1, 1t - NULL, 16MB, openings.epd):
+Elo: -34.86 +/- 74.31, nElo: -36.52 +/- 76.13
+LOS: 17.36 %, DrawRatio: 35.00 %, PairsRatio: 0.73
+Games: 80, Wins: 31, Losses: 39, Draws: 10, Points: 36.0 (45.00 %)
+Ptnml(0-2): [10, 5, 14, 5, 6], WL/DD Ratio: inf
+--------------------------------------------------
+Started game 83 of 200 (Chelo-1.0.1 vs Fruit-2.1)
+Finished game 82 (Fruit-2.1 vs Chelo-1.0.1): 1-0 {White wins by adjudication}
+Started game 84 of 200 (Fruit-2.1 vs Chelo-1.0.1)
+Finished game 84 (Fruit-2.1 vs Chelo-1.0.1): 0-1 {Black wins by adjudication}
+Started game 85 of 200 (Chelo-1.0.1 vs Fruit-2.1)
+Finished game 83 (Chelo-1.0.1 vs Fruit-2.1): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 86 of 200 (Fruit-2.1 vs Chelo-1.0.1)
+Finished game 85 (Chelo-1.0.1 vs Fruit-2.1): 1-0 {White wins by adjudication}
+Started game 87 of 200 (Chelo-1.0.1 vs Fruit-2.1)
+Finished game 86 (Fruit-2.1 vs Chelo-1.0.1): 0-1 {Black wins by adjudication}
+Started game 88 of 200 (Fruit-2.1 vs Chelo-1.0.1)
+Finished game 87 (Chelo-1.0.1 vs Fruit-2.1): 0-1 {Black wins by adjudication}
+Started game 89 of 200 (Chelo-1.0.1 vs Fruit-2.1)
+Finished game 88 (Fruit-2.1 vs Chelo-1.0.1): 1-0 {White wins by adjudication}
+Started game 90 of 200 (Fruit-2.1 vs Chelo-1.0.1)
+Finished game 89 (Chelo-1.0.1 vs Fruit-2.1): 0-1 {Black wins by adjudication}
+Started game 91 of 200 (Chelo-1.0.1 vs Fruit-2.1)
+board_init_list(): illegal position
+Warning; Engine Fruit-2.1 is not responsive
+Finished game 91 (Chelo-1.0.1 vs Fruit-2.1): 1-0 {Black disconnects}
+Started game 92 of 200 (Fruit-2.1 vs Chelo-1.0.1)
+board_init_list(): illegal position
+Warning; Engine Fruit-2.1 is not responsive
+Warning; Engine Fruit-2.1 is not responsive
+Finished game 92 (Fruit-2.1 vs Chelo-1.0.1): 0-1 {White disconnects}
+Started game 93 of 200 (Chelo-1.0.1 vs Fruit-2.1)
+Finished game 90 (Fruit-2.1 vs Chelo-1.0.1): 1-0 {White wins by adjudication}
+Started game 94 of 200 (Fruit-2.1 vs Chelo-1.0.1)
+Finished game 93 (Chelo-1.0.1 vs Fruit-2.1): 1-0 {White wins by adjudication}
+Started game 95 of 200 (Chelo-1.0.1 vs Fruit-2.1)
+Finished game 94 (Fruit-2.1 vs Chelo-1.0.1): 1-0 {White wins by adjudication}
+Started game 96 of 200 (Fruit-2.1 vs Chelo-1.0.1)
+Finished game 95 (Chelo-1.0.1 vs Fruit-2.1): 1-0 {White wins by adjudication}
+Started game 97 of 200 (Chelo-1.0.1 vs Fruit-2.1)
+Finished game 96 (Fruit-2.1 vs Chelo-1.0.1): 1-0 {White wins by adjudication}
+Started game 98 of 200 (Fruit-2.1 vs Chelo-1.0.1)
+Finished game 97 (Chelo-1.0.1 vs Fruit-2.1): 0-1 {Black wins by adjudication}
+Started game 99 of 200 (Chelo-1.0.1 vs Fruit-2.1)
+Finished game 98 (Fruit-2.1 vs Chelo-1.0.1): 1-0 {White wins by adjudication}
+Started game 100 of 200 (Fruit-2.1 vs Chelo-1.0.1)
+Finished game 99 (Chelo-1.0.1 vs Fruit-2.1): 0-1 {Black wins by adjudication}
+Started game 101 of 200 (Chelo-1.0.1 vs Fruit-2.1)
+Finished game 100 (Fruit-2.1 vs Chelo-1.0.1): 1-0 {White wins by adjudication}
+--------------------------------------------------
+Results of Chelo-1.0.1 vs Fruit-2.1 (10+0.1, 1t - NULL, 16MB, openings.epd):
+Elo: -38.37 +/- 68.65, nElo: -38.89 +/- 68.10
+LOS: 13.15 %, DrawRatio: 34.00 %, PairsRatio: 0.74
+Games: 100, Wins: 39, Losses: 50, Draws: 11, Points: 44.5 (44.50 %)
+Ptnml(0-2): [14, 5, 17, 6, 8], WL/DD Ratio: inf
+--------------------------------------------------
+Started game 102 of 200 (Fruit-2.1 vs Chelo-1.0.1)
+Finished game 101 (Chelo-1.0.1 vs Fruit-2.1): 0-1 {Black wins by adjudication}
+Started game 103 of 200 (Chelo-1.0.1 vs Fruit-2.1)
+Finished game 102 (Fruit-2.1 vs Chelo-1.0.1): 1-0 {White wins by adjudication}
+Started game 104 of 200 (Fruit-2.1 vs Chelo-1.0.1)
+Finished game 103 (Chelo-1.0.1 vs Fruit-2.1): 1-0 {White wins by adjudication}
+Started game 105 of 200 (Chelo-1.0.1 vs Fruit-2.1)
+Finished game 104 (Fruit-2.1 vs Chelo-1.0.1): 1-0 {White wins by adjudication}
+Started game 106 of 200 (Fruit-2.1 vs Chelo-1.0.1)
+Finished game 105 (Chelo-1.0.1 vs Fruit-2.1): 0-1 {Black wins by adjudication}
+Started game 107 of 200 (Chelo-1.0.1 vs Fruit-2.1)
+Finished game 107 (Chelo-1.0.1 vs Fruit-2.1): 1-0 {White wins by adjudication}
+Started game 108 of 200 (Fruit-2.1 vs Chelo-1.0.1)
+Finished game 106 (Fruit-2.1 vs Chelo-1.0.1): 0-1 {Black wins by adjudication}
+Started game 109 of 200 (Chelo-1.0.1 vs Fruit-2.1)
+Finished game 108 (Fruit-2.1 vs Chelo-1.0.1): 0-1 {Black wins by adjudication}
+Started game 110 of 200 (Fruit-2.1 vs Chelo-1.0.1)
+Finished game 110 (Fruit-2.1 vs Chelo-1.0.1): 0-1 {Black wins by adjudication}
+Started game 111 of 200 (Chelo-1.0.1 vs Fruit-2.1)
+Finished game 109 (Chelo-1.0.1 vs Fruit-2.1): 1/2-1/2 {Draw by adjudication}
+Started game 112 of 200 (Fruit-2.1 vs Chelo-1.0.1)
+Finished game 112 (Fruit-2.1 vs Chelo-1.0.1): 0-1 {Black wins by adjudication}
+Started game 113 of 200 (Chelo-1.0.1 vs Fruit-2.1)
+Finished game 111 (Chelo-1.0.1 vs Fruit-2.1): 1-0 {White wins by adjudication}
+Started game 114 of 200 (Fruit-2.1 vs Chelo-1.0.1)
+Finished game 113 (Chelo-1.0.1 vs Fruit-2.1): 0-1 {Black wins by adjudication}
+Started game 115 of 200 (Chelo-1.0.1 vs Fruit-2.1)
+Finished game 114 (Fruit-2.1 vs Chelo-1.0.1): 1-0 {White wins by adjudication}
+Started game 116 of 200 (Fruit-2.1 vs Chelo-1.0.1)
+Finished game 115 (Chelo-1.0.1 vs Fruit-2.1): 1-0 {White wins by adjudication}
+Started game 117 of 200 (Chelo-1.0.1 vs Fruit-2.1)
+Finished game 116 (Fruit-2.1 vs Chelo-1.0.1): 1-0 {White wins by adjudication}
+Started game 118 of 200 (Fruit-2.1 vs Chelo-1.0.1)
+Finished game 117 (Chelo-1.0.1 vs Fruit-2.1): 0-1 {Black wins by adjudication}
+Started game 119 of 200 (Chelo-1.0.1 vs Fruit-2.1)
+Finished game 118 (Fruit-2.1 vs Chelo-1.0.1): 1-0 {White wins by adjudication}
+Started game 120 of 200 (Fruit-2.1 vs Chelo-1.0.1)
+Finished game 119 (Chelo-1.0.1 vs Fruit-2.1): 0-1 {Black wins by adjudication}
+Started game 121 of 200 (Chelo-1.0.1 vs Fruit-2.1)
+Finished game 120 (Fruit-2.1 vs Chelo-1.0.1): 1-0 {White wins by adjudication}
+--------------------------------------------------
+Results of Chelo-1.0.1 vs Fruit-2.1 (10+0.1, 1t - NULL, 16MB, openings.epd):
+Elo: -40.72 +/- 63.96, nElo: -40.41 +/- 62.16
+LOS: 10.13 %, DrawRatio: 33.33 %, PairsRatio: 0.74
+Games: 120, Wins: 47, Losses: 61, Draws: 12, Points: 53.0 (44.17 %)
+Ptnml(0-2): [18, 5, 20, 7, 10], WL/DD Ratio: inf
+--------------------------------------------------
+Started game 122 of 200 (Fruit-2.1 vs Chelo-1.0.1)
+Finished game 121 (Chelo-1.0.1 vs Fruit-2.1): 0-1 {Black wins by adjudication}
+Started game 123 of 200 (Chelo-1.0.1 vs Fruit-2.1)
+Finished game 122 (Fruit-2.1 vs Chelo-1.0.1): 0-1 {Black wins by adjudication}
+Started game 124 of 200 (Fruit-2.1 vs Chelo-1.0.1)
+Finished game 123 (Chelo-1.0.1 vs Fruit-2.1): 0-1 {Black wins by adjudication}
+Started game 125 of 200 (Chelo-1.0.1 vs Fruit-2.1)
+Finished game 124 (Fruit-2.1 vs Chelo-1.0.1): 0-1 {Black mates}
+Started game 126 of 200 (Fruit-2.1 vs Chelo-1.0.1)
+Finished game 125 (Chelo-1.0.1 vs Fruit-2.1): 0-1 {Black wins by adjudication}
+Started game 127 of 200 (Chelo-1.0.1 vs Fruit-2.1)
+Finished game 126 (Fruit-2.1 vs Chelo-1.0.1): 0-1 {Black wins by adjudication}
+Started game 128 of 200 (Fruit-2.1 vs Chelo-1.0.1)
+Finished game 127 (Chelo-1.0.1 vs Fruit-2.1): 0-1 {Black wins by adjudication}
+Started game 129 of 200 (Chelo-1.0.1 vs Fruit-2.1)
+Finished game 129 (Chelo-1.0.1 vs Fruit-2.1): 0-1 {Black wins by adjudication}
+Started game 130 of 200 (Fruit-2.1 vs Chelo-1.0.1)
+Finished game 128 (Fruit-2.1 vs Chelo-1.0.1): 1-0 {White wins by adjudication}
+Started game 131 of 200 (Chelo-1.0.1 vs Fruit-2.1)
+Finished game 131 (Chelo-1.0.1 vs Fruit-2.1): 1-0 {White wins by adjudication}
+Started game 132 of 200 (Fruit-2.1 vs Chelo-1.0.1)
+Finished game 130 (Fruit-2.1 vs Chelo-1.0.1): 1/2-1/2 {Draw by fifty moves rule}
+Started game 133 of 200 (Chelo-1.0.1 vs Fruit-2.1)
+Finished game 133 (Chelo-1.0.1 vs Fruit-2.1): 0-1 {Black wins by adjudication}
+Started game 134 of 200 (Fruit-2.1 vs Chelo-1.0.1)
+Finished game 132 (Fruit-2.1 vs Chelo-1.0.1): 1-0 {White wins by adjudication}
+Started game 135 of 200 (Chelo-1.0.1 vs Fruit-2.1)
+Finished game 135 (Chelo-1.0.1 vs Fruit-2.1): 0-1 {Black wins by adjudication}
+Started game 136 of 200 (Fruit-2.1 vs Chelo-1.0.1)
+Finished game 134 (Fruit-2.1 vs Chelo-1.0.1): 1-0 {White wins by adjudication}
+Started game 137 of 200 (Chelo-1.0.1 vs Fruit-2.1)
+Finished game 137 (Chelo-1.0.1 vs Fruit-2.1): 0-1 {Black wins by adjudication}
+Started game 138 of 200 (Fruit-2.1 vs Chelo-1.0.1)
+Finished game 136 (Fruit-2.1 vs Chelo-1.0.1): 0-1 {Black wins by adjudication}
+Started game 139 of 200 (Chelo-1.0.1 vs Fruit-2.1)
+Finished game 139 (Chelo-1.0.1 vs Fruit-2.1): 0-1 {Black wins by adjudication}
+Started game 140 of 200 (Fruit-2.1 vs Chelo-1.0.1)
+Finished game 138 (Fruit-2.1 vs Chelo-1.0.1): 1-0 {White wins by adjudication}
+Started game 141 of 200 (Chelo-1.0.1 vs Fruit-2.1)
+board_init_list(): illegal position
+Warning; Engine Fruit-2.1 is not responsive
+Warning; Engine Fruit-2.1 is not responsive
+Finished game 141 (Chelo-1.0.1 vs Fruit-2.1): 1-0 {Black disconnects}
+Started game 142 of 200 (Fruit-2.1 vs Chelo-1.0.1)
+board_init_list(): illegal position
+Warning; Engine Fruit-2.1 is not responsive
+Warning; Engine Fruit-2.1 is not responsive
+Finished game 142 (Fruit-2.1 vs Chelo-1.0.1): 0-1 {White disconnects}
+Started game 143 of 200 (Chelo-1.0.1 vs Fruit-2.1)
+Finished game 140 (Fruit-2.1 vs Chelo-1.0.1): 1-0 {White wins by adjudication}
+--------------------------------------------------
+Results of Chelo-1.0.1 vs Fruit-2.1 (10+0.1, 1t - NULL, 16MB, openings.epd):
+Elo: -51.76 +/- 58.34, nElo: -51.97 +/- 57.14
+LOS: 3.73 %, DrawRatio: 35.21 %, PairsRatio: 0.64
+Games: 142, Wins: 54, Losses: 75, Draws: 13, Points: 60.5 (42.61 %)
+Ptnml(0-2): [22, 6, 25, 7, 11], WL/DD Ratio: inf
+--------------------------------------------------
+Started game 144 of 200 (Fruit-2.1 vs Chelo-1.0.1)
+Finished game 143 (Chelo-1.0.1 vs Fruit-2.1): 1-0 {White wins by adjudication}
+Started game 145 of 200 (Chelo-1.0.1 vs Fruit-2.1)
+Finished game 144 (Fruit-2.1 vs Chelo-1.0.1): 1-0 {White wins by adjudication}
+Started game 146 of 200 (Fruit-2.1 vs Chelo-1.0.1)
+Finished game 146 (Fruit-2.1 vs Chelo-1.0.1): 1-0 {White mates}
+Started game 147 of 200 (Chelo-1.0.1 vs Fruit-2.1)
+Finished game 145 (Chelo-1.0.1 vs Fruit-2.1): 0-1 {Black wins by adjudication}
+Started game 148 of 200 (Fruit-2.1 vs Chelo-1.0.1)
+Finished game 148 (Fruit-2.1 vs Chelo-1.0.1): 1-0 {White wins by adjudication}
+Started game 149 of 200 (Chelo-1.0.1 vs Fruit-2.1)
+Finished game 147 (Chelo-1.0.1 vs Fruit-2.1): 0-1 {Black wins by adjudication}
+Started game 150 of 200 (Fruit-2.1 vs Chelo-1.0.1)
+Finished game 149 (Chelo-1.0.1 vs Fruit-2.1): 1-0 {White wins by adjudication}
+Started game 151 of 200 (Chelo-1.0.1 vs Fruit-2.1)
+Finished game 150 (Fruit-2.1 vs Chelo-1.0.1): 0-1 {Black wins by adjudication}
+Started game 152 of 200 (Fruit-2.1 vs Chelo-1.0.1)
+Finished game 151 (Chelo-1.0.1 vs Fruit-2.1): 0-1 {Black wins by adjudication}
+Started game 153 of 200 (Chelo-1.0.1 vs Fruit-2.1)
+Finished game 152 (Fruit-2.1 vs Chelo-1.0.1): 0-1 {Black wins by adjudication}
+Started game 154 of 200 (Fruit-2.1 vs Chelo-1.0.1)
+Finished game 153 (Chelo-1.0.1 vs Fruit-2.1): 0-1 {Black wins by adjudication}
+Started game 155 of 200 (Chelo-1.0.1 vs Fruit-2.1)
+Finished game 154 (Fruit-2.1 vs Chelo-1.0.1): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 156 of 200 (Fruit-2.1 vs Chelo-1.0.1)
+Finished game 155 (Chelo-1.0.1 vs Fruit-2.1): 1-0 {White wins by adjudication}
+Started game 157 of 200 (Chelo-1.0.1 vs Fruit-2.1)
+Finished game 157 (Chelo-1.0.1 vs Fruit-2.1): 1-0 {White wins by adjudication}
+Started game 158 of 200 (Fruit-2.1 vs Chelo-1.0.1)
+Finished game 156 (Fruit-2.1 vs Chelo-1.0.1): 1-0 {White wins by adjudication}
+Started game 159 of 200 (Chelo-1.0.1 vs Fruit-2.1)
+Finished game 158 (Fruit-2.1 vs Chelo-1.0.1): 1-0 {White wins by adjudication}
+Started game 160 of 200 (Fruit-2.1 vs Chelo-1.0.1)
+Finished game 159 (Chelo-1.0.1 vs Fruit-2.1): 1-0 {White wins by adjudication}
+Started game 161 of 200 (Chelo-1.0.1 vs Fruit-2.1)
+Finished game 160 (Fruit-2.1 vs Chelo-1.0.1): 0-1 {Black wins by adjudication}
+--------------------------------------------------
+Results of Chelo-1.0.1 vs Fruit-2.1 (10+0.1, 1t - NULL, 16MB, openings.epd):
+Elo: -48.08 +/- 54.64, nElo: -48.39 +/- 53.83
+LOS: 3.91 %, DrawRatio: 36.25 %, PairsRatio: 0.65
+Games: 160, Wins: 62, Losses: 84, Draws: 14, Points: 69.0 (43.12 %)
+Ptnml(0-2): [24, 7, 29, 7, 13], WL/DD Ratio: inf
+--------------------------------------------------
+Started game 162 of 200 (Fruit-2.1 vs Chelo-1.0.1)
+Finished game 161 (Chelo-1.0.1 vs Fruit-2.1): 1-0 {White wins by adjudication}
+Started game 163 of 200 (Chelo-1.0.1 vs Fruit-2.1)
+Finished game 162 (Fruit-2.1 vs Chelo-1.0.1): 0-1 {Black wins by adjudication}
+Started game 164 of 200 (Fruit-2.1 vs Chelo-1.0.1)
+Finished game 163 (Chelo-1.0.1 vs Fruit-2.1): 0-1 {Black wins by adjudication}
+Started game 165 of 200 (Chelo-1.0.1 vs Fruit-2.1)
+Finished game 164 (Fruit-2.1 vs Chelo-1.0.1): 1-0 {White wins by adjudication}
+Started game 166 of 200 (Fruit-2.1 vs Chelo-1.0.1)
+Finished game 165 (Chelo-1.0.1 vs Fruit-2.1): 1-0 {White wins by adjudication}
+Started game 167 of 200 (Chelo-1.0.1 vs Fruit-2.1)
+Finished game 167 (Chelo-1.0.1 vs Fruit-2.1): 0-1 {Black wins by adjudication}
+Started game 168 of 200 (Fruit-2.1 vs Chelo-1.0.1)
+Finished game 166 (Fruit-2.1 vs Chelo-1.0.1): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 169 of 200 (Chelo-1.0.1 vs Fruit-2.1)
+Finished game 168 (Fruit-2.1 vs Chelo-1.0.1): 0-1 {Black wins by adjudication}
+Started game 170 of 200 (Fruit-2.1 vs Chelo-1.0.1)
+Finished game 169 (Chelo-1.0.1 vs Fruit-2.1): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 171 of 200 (Chelo-1.0.1 vs Fruit-2.1)
+Finished game 170 (Fruit-2.1 vs Chelo-1.0.1): 1-0 {White wins by adjudication}
+Started game 172 of 200 (Fruit-2.1 vs Chelo-1.0.1)
+Finished game 171 (Chelo-1.0.1 vs Fruit-2.1): 0-1 {Black mates}
+Started game 173 of 200 (Chelo-1.0.1 vs Fruit-2.1)
+Finished game 172 (Fruit-2.1 vs Chelo-1.0.1): 0-1 {Black wins by adjudication}
+Started game 174 of 200 (Fruit-2.1 vs Chelo-1.0.1)
+Finished game 173 (Chelo-1.0.1 vs Fruit-2.1): 0-1 {Black wins by adjudication}
+Started game 175 of 200 (Chelo-1.0.1 vs Fruit-2.1)
+Finished game 174 (Fruit-2.1 vs Chelo-1.0.1): 1-0 {White wins by adjudication}
+Started game 176 of 200 (Fruit-2.1 vs Chelo-1.0.1)
+Finished game 175 (Chelo-1.0.1 vs Fruit-2.1): 1-0 {White wins by adjudication}
+Started game 177 of 200 (Chelo-1.0.1 vs Fruit-2.1)
+Finished game 177 (Chelo-1.0.1 vs Fruit-2.1): 0-1 {Black wins by adjudication}
+Started game 178 of 200 (Fruit-2.1 vs Chelo-1.0.1)
+Finished game 176 (Fruit-2.1 vs Chelo-1.0.1): 1-0 {White wins by adjudication}
+Started game 179 of 200 (Chelo-1.0.1 vs Fruit-2.1)
+Finished game 179 (Chelo-1.0.1 vs Fruit-2.1): 0-1 {Black wins by adjudication}
+Started game 180 of 200 (Fruit-2.1 vs Chelo-1.0.1)
+Finished game 178 (Fruit-2.1 vs Chelo-1.0.1): 1-0 {White wins by adjudication}
+Started game 181 of 200 (Chelo-1.0.1 vs Fruit-2.1)
+Finished game 180 (Fruit-2.1 vs Chelo-1.0.1): 0-1 {Black wins by adjudication}
+--------------------------------------------------
+Results of Chelo-1.0.1 vs Fruit-2.1 (10+0.1, 1t - NULL, 16MB, openings.epd):
+Elo: -50.54 +/- 51.13, nElo: -51.27 +/- 50.76
+LOS: 2.39 %, DrawRatio: 36.67 %, PairsRatio: 0.63
+Games: 180, Wins: 69, Losses: 95, Draws: 16, Points: 77.0 (42.78 %)
+Ptnml(0-2): [27, 8, 33, 8, 14], WL/DD Ratio: inf
+--------------------------------------------------
+Started game 182 of 200 (Fruit-2.1 vs Chelo-1.0.1)
+Finished game 181 (Chelo-1.0.1 vs Fruit-2.1): 1-0 {White wins by adjudication}
+Started game 183 of 200 (Chelo-1.0.1 vs Fruit-2.1)
+Finished game 182 (Fruit-2.1 vs Chelo-1.0.1): 1-0 {White wins by adjudication}
+Started game 184 of 200 (Fruit-2.1 vs Chelo-1.0.1)
+Finished game 183 (Chelo-1.0.1 vs Fruit-2.1): 1-0 {White wins by adjudication}
+Started game 185 of 200 (Chelo-1.0.1 vs Fruit-2.1)
+Finished game 184 (Fruit-2.1 vs Chelo-1.0.1): 0-1 {Black wins by adjudication}
+Started game 186 of 200 (Fruit-2.1 vs Chelo-1.0.1)
+Finished game 185 (Chelo-1.0.1 vs Fruit-2.1): 1-0 {White wins by adjudication}
+Started game 187 of 200 (Chelo-1.0.1 vs Fruit-2.1)
+Finished game 186 (Fruit-2.1 vs Chelo-1.0.1): 1-0 {White wins by adjudication}
+Started game 188 of 200 (Fruit-2.1 vs Chelo-1.0.1)
+Finished game 187 (Chelo-1.0.1 vs Fruit-2.1): 0-1 {Black wins by adjudication}
+Started game 189 of 200 (Chelo-1.0.1 vs Fruit-2.1)
+Finished game 189 (Chelo-1.0.1 vs Fruit-2.1): 0-1 {Black wins by adjudication}
+Started game 190 of 200 (Fruit-2.1 vs Chelo-1.0.1)
+Finished game 188 (Fruit-2.1 vs Chelo-1.0.1): 0-1 {Black wins by adjudication}
+Started game 191 of 200 (Chelo-1.0.1 vs Fruit-2.1)
+board_init_list(): illegal position
+Warning; Engine Fruit-2.1 is not responsive
+Warning; Engine Fruit-2.1 is not responsive
+Finished game 191 (Chelo-1.0.1 vs Fruit-2.1): 1-0 {Black disconnects}
+Started game 192 of 200 (Fruit-2.1 vs Chelo-1.0.1)
+board_init_list(): illegal position
+Warning; Engine Fruit-2.1 is not responsive
+Warning; Engine Fruit-2.1 is not responsive
+Finished game 192 (Fruit-2.1 vs Chelo-1.0.1): 0-1 {White disconnects}
+Started game 193 of 200 (Chelo-1.0.1 vs Fruit-2.1)
+Finished game 190 (Fruit-2.1 vs Chelo-1.0.1): 1/2-1/2 {Draw by insufficient mating material}
+Started game 194 of 200 (Fruit-2.1 vs Chelo-1.0.1)
+Finished game 193 (Chelo-1.0.1 vs Fruit-2.1): 1-0 {White wins by adjudication}
+Started game 195 of 200 (Chelo-1.0.1 vs Fruit-2.1)
+Finished game 194 (Fruit-2.1 vs Chelo-1.0.1): 1-0 {White wins by adjudication}
+Started game 196 of 200 (Fruit-2.1 vs Chelo-1.0.1)
+Finished game 195 (Chelo-1.0.1 vs Fruit-2.1): 1-0 {White wins by adjudication}
+Started game 197 of 200 (Chelo-1.0.1 vs Fruit-2.1)
+Finished game 196 (Fruit-2.1 vs Chelo-1.0.1): 0-1 {Black wins by adjudication}
+Started game 198 of 200 (Fruit-2.1 vs Chelo-1.0.1)
+Finished game 197 (Chelo-1.0.1 vs Fruit-2.1): 0-1 {Black wins by adjudication}
+Started game 199 of 200 (Chelo-1.0.1 vs Fruit-2.1)
+Finished game 198 (Fruit-2.1 vs Chelo-1.0.1): 1-0 {White wins by adjudication}
+Started game 200 of 200 (Fruit-2.1 vs Chelo-1.0.1)
+Finished game 199 (Chelo-1.0.1 vs Fruit-2.1): 1/2-1/2 {Draw by 3-fold repetition}
+Finished game 200 (Fruit-2.1 vs Chelo-1.0.1): 0-1 {Black wins by adjudication}
+--------------------------------------------------
+Results of Chelo-1.0.1 vs Fruit-2.1 (10+0.1, 1t - NULL, 16MB, openings.epd):
+Elo: -38.37 +/- 48.22, nElo: -38.89 +/- 48.15
+LOS: 5.67 %, DrawRatio: 37.00 %, PairsRatio: 0.70
+Games: 200, Wins: 80, Losses: 102, Draws: 18, Points: 89.0 (44.50 %)
+Ptnml(0-2): [28, 9, 37, 9, 17], WL/DD Ratio: inf
+--------------------------------------------------
+
+Player: Fruit-2.1
+  Timeouts: 0
+  Crashed: 8
+
+Finished match
+Total Time: 00:34:30 (hours:minutes:seconds)
+

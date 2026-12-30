@@ -1,0 +1,509 @@
+====================================================
+CheloM 1.0.1 (394 KB) vs GNU Chess 6.2.7 (Unhandicapped)
+Games: 200 (100 paired rounds) | TC: 10+0.1 | Concurrency: 2
+Runner: Linux 7.0.0-1018-aws x86_64 | CPU: 2 cores
+====================================================
+Started game 1 of 200 (CheloM-1.0.1 vs GNUChess-6.2.7)
+Started game 2 of 200 (GNUChess-6.2.7 vs CheloM-1.0.1)
+Finished game 2 (GNUChess-6.2.7 vs CheloM-1.0.1): 1-0 {White wins by adjudication}
+Started game 3 of 200 (CheloM-1.0.1 vs GNUChess-6.2.7)
+Finished game 1 (CheloM-1.0.1 vs GNUChess-6.2.7): 1-0 {White wins by adjudication}
+Started game 4 of 200 (GNUChess-6.2.7 vs CheloM-1.0.1)
+Finished game 4 (GNUChess-6.2.7 vs CheloM-1.0.1): 1-0 {White wins by adjudication}
+Started game 5 of 200 (CheloM-1.0.1 vs GNUChess-6.2.7)
+Finished game 3 (CheloM-1.0.1 vs GNUChess-6.2.7): 0-1 {Black wins by adjudication}
+Started game 6 of 200 (GNUChess-6.2.7 vs CheloM-1.0.1)
+Finished game 6 (GNUChess-6.2.7 vs CheloM-1.0.1): 1-0 {White wins by adjudication}
+Started game 7 of 200 (CheloM-1.0.1 vs GNUChess-6.2.7)
+Finished game 5 (CheloM-1.0.1 vs GNUChess-6.2.7): 0-1 {Black wins by adjudication}
+Started game 8 of 200 (GNUChess-6.2.7 vs CheloM-1.0.1)
+Finished game 8 (GNUChess-6.2.7 vs CheloM-1.0.1): 1-0 {White wins by adjudication}
+Started game 9 of 200 (CheloM-1.0.1 vs GNUChess-6.2.7)
+Finished game 7 (CheloM-1.0.1 vs GNUChess-6.2.7): 0-1 {Black wins by adjudication}
+Started game 10 of 200 (GNUChess-6.2.7 vs CheloM-1.0.1)
+Finished game 9 (CheloM-1.0.1 vs GNUChess-6.2.7): 0-1 {Black wins by adjudication}
+Started game 11 of 200 (CheloM-1.0.1 vs GNUChess-6.2.7)
+Finished game 10 (GNUChess-6.2.7 vs CheloM-1.0.1): 1-0 {White wins by adjudication}
+Started game 12 of 200 (GNUChess-6.2.7 vs CheloM-1.0.1)
+Finished game 12 (GNUChess-6.2.7 vs CheloM-1.0.1): 1-0 {White wins by adjudication}
+Started game 13 of 200 (CheloM-1.0.1 vs GNUChess-6.2.7)
+Finished game 11 (CheloM-1.0.1 vs GNUChess-6.2.7): 0-1 {Black wins by adjudication}
+Started game 14 of 200 (GNUChess-6.2.7 vs CheloM-1.0.1)
+Finished game 13 (CheloM-1.0.1 vs GNUChess-6.2.7): 0-1 {Black wins by adjudication}
+Started game 15 of 200 (CheloM-1.0.1 vs GNUChess-6.2.7)
+Finished game 14 (GNUChess-6.2.7 vs CheloM-1.0.1): 1-0 {White wins by adjudication}
+Started game 16 of 200 (GNUChess-6.2.7 vs CheloM-1.0.1)
+Finished game 16 (GNUChess-6.2.7 vs CheloM-1.0.1): 1-0 {White wins by adjudication}
+Started game 17 of 200 (CheloM-1.0.1 vs GNUChess-6.2.7)
+Finished game 15 (CheloM-1.0.1 vs GNUChess-6.2.7): 0-1 {Black wins by adjudication}
+Started game 18 of 200 (GNUChess-6.2.7 vs CheloM-1.0.1)
+Finished game 17 (CheloM-1.0.1 vs GNUChess-6.2.7): 0-1 {Black wins by adjudication}
+Started game 19 of 200 (CheloM-1.0.1 vs GNUChess-6.2.7)
+Finished game 18 (GNUChess-6.2.7 vs CheloM-1.0.1): 1-0 {White wins by adjudication}
+Started game 20 of 200 (GNUChess-6.2.7 vs CheloM-1.0.1)
+Finished game 19 (CheloM-1.0.1 vs GNUChess-6.2.7): 0-1 {Black wins by adjudication}
+Started game 21 of 200 (CheloM-1.0.1 vs GNUChess-6.2.7)
+Finished game 20 (GNUChess-6.2.7 vs CheloM-1.0.1): 1-0 {White wins by adjudication}
+--------------------------------------------------
+Results of CheloM-1.0.1 vs GNUChess-6.2.7 (10+0.1, 1t - NULL, 16MB, openings.epd):
+Elo: -511.50 +/- nan, nElo: -737.02 +/- 152.27
+LOS: 0.00 %, DrawRatio: 10.00 %, PairsRatio: 0.00
+Games: 20, Wins: 1, Losses: 19, Draws: 0, Points: 1.0 (5.00 %)
+Ptnml(0-2): [9, 0, 1, 0, 0], WL/DD Ratio: inf
+--------------------------------------------------
+Started game 22 of 200 (GNUChess-6.2.7 vs CheloM-1.0.1)
+Finished game 21 (CheloM-1.0.1 vs GNUChess-6.2.7): 1-0 {White wins by adjudication}
+Started game 23 of 200 (CheloM-1.0.1 vs GNUChess-6.2.7)
+Finished game 22 (GNUChess-6.2.7 vs CheloM-1.0.1): 1-0 {White wins by adjudication}
+Started game 24 of 200 (GNUChess-6.2.7 vs CheloM-1.0.1)
+Finished game 23 (CheloM-1.0.1 vs GNUChess-6.2.7): 0-1 {Black wins by adjudication}
+Started game 25 of 200 (CheloM-1.0.1 vs GNUChess-6.2.7)
+Finished game 25 (CheloM-1.0.1 vs GNUChess-6.2.7): 0-1 {Black wins by adjudication}
+Started game 26 of 200 (GNUChess-6.2.7 vs CheloM-1.0.1)
+Finished game 24 (GNUChess-6.2.7 vs CheloM-1.0.1): 1-0 {White wins by adjudication}
+Started game 27 of 200 (CheloM-1.0.1 vs GNUChess-6.2.7)
+Finished game 26 (GNUChess-6.2.7 vs CheloM-1.0.1): 1-0 {White wins by adjudication}
+Started game 28 of 200 (GNUChess-6.2.7 vs CheloM-1.0.1)
+Finished game 27 (CheloM-1.0.1 vs GNUChess-6.2.7): 0-1 {Black wins by adjudication}
+Started game 29 of 200 (CheloM-1.0.1 vs GNUChess-6.2.7)
+Finished game 29 (CheloM-1.0.1 vs GNUChess-6.2.7): 0-1 {Black wins by adjudication}
+Started game 30 of 200 (GNUChess-6.2.7 vs CheloM-1.0.1)
+Finished game 28 (GNUChess-6.2.7 vs CheloM-1.0.1): 1-0 {White wins by adjudication}
+Started game 31 of 200 (CheloM-1.0.1 vs GNUChess-6.2.7)
+Finished game 30 (GNUChess-6.2.7 vs CheloM-1.0.1): 1-0 {White wins by adjudication}
+Started game 32 of 200 (GNUChess-6.2.7 vs CheloM-1.0.1)
+gnuchess: engine.cc:558: void ForwardEngineOutputToUser(): Assertion `nread < BUF_SIZE-1' failed.
+Warning; Engine GNUChess-6.2.7 is not responsive
+Finished game 31 (CheloM-1.0.1 vs GNUChess-6.2.7): 1-0 {Black disconnects}
+Started game 33 of 200 (CheloM-1.0.1 vs GNUChess-6.2.7)
+Finished game 32 (GNUChess-6.2.7 vs CheloM-1.0.1): 1-0 {White wins by adjudication}
+Started game 34 of 200 (GNUChess-6.2.7 vs CheloM-1.0.1)
+Finished game 33 (CheloM-1.0.1 vs GNUChess-6.2.7): 0-1 {Black wins by adjudication}
+Started game 35 of 200 (CheloM-1.0.1 vs GNUChess-6.2.7)
+Finished game 34 (GNUChess-6.2.7 vs CheloM-1.0.1): 1-0 {White wins by adjudication}
+Started game 36 of 200 (GNUChess-6.2.7 vs CheloM-1.0.1)
+Finished game 35 (CheloM-1.0.1 vs GNUChess-6.2.7): 0-1 {Black wins by adjudication}
+Started game 37 of 200 (CheloM-1.0.1 vs GNUChess-6.2.7)
+Finished game 36 (GNUChess-6.2.7 vs CheloM-1.0.1): 1-0 {White wins by adjudication}
+Started game 38 of 200 (GNUChess-6.2.7 vs CheloM-1.0.1)
+Finished game 37 (CheloM-1.0.1 vs GNUChess-6.2.7): 0-1 {Black wins by adjudication}
+Started game 39 of 200 (CheloM-1.0.1 vs GNUChess-6.2.7)
+Finished game 38 (GNUChess-6.2.7 vs CheloM-1.0.1): 1-0 {White wins by adjudication}
+Started game 40 of 200 (GNUChess-6.2.7 vs CheloM-1.0.1)
+Finished game 39 (CheloM-1.0.1 vs GNUChess-6.2.7): 0-1 {Black wins by adjudication}
+Started game 41 of 200 (CheloM-1.0.1 vs GNUChess-6.2.7)
+board_init_list(): illegal position
+Warning; Engine GNUChess-6.2.7 is not responsive
+Warning; Engine GNUChess-6.2.7 is not responsive
+Finished game 41 (CheloM-1.0.1 vs GNUChess-6.2.7): 1-0 {Black disconnects}
+Started game 42 of 200 (GNUChess-6.2.7 vs CheloM-1.0.1)
+board_init_list(): illegal position
+Warning; Engine GNUChess-6.2.7 is not responsive
+Finished game 42 (GNUChess-6.2.7 vs CheloM-1.0.1): 0-1 {White disconnects}
+Started game 43 of 200 (CheloM-1.0.1 vs GNUChess-6.2.7)
+Finished game 40 (GNUChess-6.2.7 vs CheloM-1.0.1): 1-0 {White wins by adjudication}
+--------------------------------------------------
+Results of CheloM-1.0.1 vs GNUChess-6.2.7 (10+0.1, 1t - NULL, 16MB, openings.epd):
+Elo: -347.69 +/- 331.72, nElo: -355.88 +/- 105.07
+LOS: 0.00 %, DrawRatio: 14.29 %, PairsRatio: 0.06
+Games: 42, Wins: 5, Losses: 37, Draws: 0, Points: 5.0 (11.90 %)
+Ptnml(0-2): [17, 0, 3, 0, 1], WL/DD Ratio: inf
+--------------------------------------------------
+Started game 44 of 200 (GNUChess-6.2.7 vs CheloM-1.0.1)
+Finished game 43 (CheloM-1.0.1 vs GNUChess-6.2.7): 1/2-1/2 {Draw by adjudication}
+Started game 45 of 200 (CheloM-1.0.1 vs GNUChess-6.2.7)
+Finished game 44 (GNUChess-6.2.7 vs CheloM-1.0.1): 1-0 {White wins by adjudication}
+Started game 46 of 200 (GNUChess-6.2.7 vs CheloM-1.0.1)
+Finished game 45 (CheloM-1.0.1 vs GNUChess-6.2.7): 0-1 {Black wins by adjudication}
+Started game 47 of 200 (CheloM-1.0.1 vs GNUChess-6.2.7)
+Finished game 46 (GNUChess-6.2.7 vs CheloM-1.0.1): 1-0 {White wins by adjudication}
+Started game 48 of 200 (GNUChess-6.2.7 vs CheloM-1.0.1)
+Finished game 47 (CheloM-1.0.1 vs GNUChess-6.2.7): 0-1 {Black wins by adjudication}
+Started game 49 of 200 (CheloM-1.0.1 vs GNUChess-6.2.7)
+Finished game 49 (CheloM-1.0.1 vs GNUChess-6.2.7): 0-1 {Black wins by adjudication}
+Started game 50 of 200 (GNUChess-6.2.7 vs CheloM-1.0.1)
+Finished game 48 (GNUChess-6.2.7 vs CheloM-1.0.1): 1-0 {White mates}
+Started game 51 of 200 (CheloM-1.0.1 vs GNUChess-6.2.7)
+Finished game 50 (GNUChess-6.2.7 vs CheloM-1.0.1): 1-0 {White wins by adjudication}
+Started game 52 of 200 (GNUChess-6.2.7 vs CheloM-1.0.1)
+Finished game 51 (CheloM-1.0.1 vs GNUChess-6.2.7): 1-0 {White wins by adjudication}
+Started game 53 of 200 (CheloM-1.0.1 vs GNUChess-6.2.7)
+Finished game 52 (GNUChess-6.2.7 vs CheloM-1.0.1): 1-0 {White wins by adjudication}
+Started game 54 of 200 (GNUChess-6.2.7 vs CheloM-1.0.1)
+Finished game 53 (CheloM-1.0.1 vs GNUChess-6.2.7): 0-1 {Black wins by adjudication}
+Started game 55 of 200 (CheloM-1.0.1 vs GNUChess-6.2.7)
+Finished game 55 (CheloM-1.0.1 vs GNUChess-6.2.7): 0-1 {Black wins by adjudication}
+Started game 56 of 200 (GNUChess-6.2.7 vs CheloM-1.0.1)
+Finished game 54 (GNUChess-6.2.7 vs CheloM-1.0.1): 1-0 {White wins by adjudication}
+Started game 57 of 200 (CheloM-1.0.1 vs GNUChess-6.2.7)
+Finished game 56 (GNUChess-6.2.7 vs CheloM-1.0.1): 1-0 {White wins by adjudication}
+Started game 58 of 200 (GNUChess-6.2.7 vs CheloM-1.0.1)
+Finished game 57 (CheloM-1.0.1 vs GNUChess-6.2.7): 0-1 {Black wins by adjudication}
+Started game 59 of 200 (CheloM-1.0.1 vs GNUChess-6.2.7)
+Finished game 58 (GNUChess-6.2.7 vs CheloM-1.0.1): 1-0 {White wins by adjudication}
+Started game 60 of 200 (GNUChess-6.2.7 vs CheloM-1.0.1)
+Finished game 59 (CheloM-1.0.1 vs GNUChess-6.2.7): 0-1 {Black wins by adjudication}
+Started game 61 of 200 (CheloM-1.0.1 vs GNUChess-6.2.7)
+Finished game 60 (GNUChess-6.2.7 vs CheloM-1.0.1): 1-0 {White wins by adjudication}
+--------------------------------------------------
+Results of CheloM-1.0.1 vs GNUChess-6.2.7 (10+0.1, 1t - NULL, 16MB, openings.epd):
+Elo: -366.18 +/- 202.23, nElo: -402.98 +/- 87.91
+LOS: 0.00 %, DrawRatio: 13.33 %, PairsRatio: 0.04
+Games: 60, Wins: 6, Losses: 53, Draws: 1, Points: 6.5 (10.83 %)
+Ptnml(0-2): [24, 1, 4, 0, 1], WL/DD Ratio: inf
+--------------------------------------------------
+Started game 62 of 200 (GNUChess-6.2.7 vs CheloM-1.0.1)
+Finished game 61 (CheloM-1.0.1 vs GNUChess-6.2.7): 0-1 {Black wins by adjudication}
+Started game 63 of 200 (CheloM-1.0.1 vs GNUChess-6.2.7)
+Finished game 62 (GNUChess-6.2.7 vs CheloM-1.0.1): 1-0 {White wins by adjudication}
+Started game 64 of 200 (GNUChess-6.2.7 vs CheloM-1.0.1)
+Finished game 63 (CheloM-1.0.1 vs GNUChess-6.2.7): 0-1 {Black wins by adjudication}
+Started game 65 of 200 (CheloM-1.0.1 vs GNUChess-6.2.7)
+Finished game 64 (GNUChess-6.2.7 vs CheloM-1.0.1): 1/2-1/2 {Draw by adjudication}
+Started game 66 of 200 (GNUChess-6.2.7 vs CheloM-1.0.1)
+Finished game 65 (CheloM-1.0.1 vs GNUChess-6.2.7): 0-1 {Black wins by adjudication}
+Started game 67 of 200 (CheloM-1.0.1 vs GNUChess-6.2.7)
+Finished game 66 (GNUChess-6.2.7 vs CheloM-1.0.1): 1-0 {White wins by adjudication}
+Started game 68 of 200 (GNUChess-6.2.7 vs CheloM-1.0.1)
+Finished game 67 (CheloM-1.0.1 vs GNUChess-6.2.7): 0-1 {Black wins by adjudication}
+Started game 69 of 200 (CheloM-1.0.1 vs GNUChess-6.2.7)
+Finished game 68 (GNUChess-6.2.7 vs CheloM-1.0.1): 1-0 {White mates}
+Started game 70 of 200 (GNUChess-6.2.7 vs CheloM-1.0.1)
+Finished game 69 (CheloM-1.0.1 vs GNUChess-6.2.7): 0-1 {Black wins by adjudication}
+Started game 71 of 200 (CheloM-1.0.1 vs GNUChess-6.2.7)
+Finished game 70 (GNUChess-6.2.7 vs CheloM-1.0.1): 1-0 {White wins by adjudication}
+Started game 72 of 200 (GNUChess-6.2.7 vs CheloM-1.0.1)
+Finished game 71 (CheloM-1.0.1 vs GNUChess-6.2.7): 0-1 {Black wins by adjudication}
+Started game 73 of 200 (CheloM-1.0.1 vs GNUChess-6.2.7)
+Finished game 72 (GNUChess-6.2.7 vs CheloM-1.0.1): 1-0 {White wins by adjudication}
+Started game 74 of 200 (GNUChess-6.2.7 vs CheloM-1.0.1)
+Finished game 73 (CheloM-1.0.1 vs GNUChess-6.2.7): 0-1 {Black wins by adjudication}
+Started game 75 of 200 (CheloM-1.0.1 vs GNUChess-6.2.7)
+Finished game 74 (GNUChess-6.2.7 vs CheloM-1.0.1): 1-0 {White wins by adjudication}
+Started game 76 of 200 (GNUChess-6.2.7 vs CheloM-1.0.1)
+Finished game 75 (CheloM-1.0.1 vs GNUChess-6.2.7): 1-0 {White wins by adjudication}
+Started game 77 of 200 (CheloM-1.0.1 vs GNUChess-6.2.7)
+Finished game 76 (GNUChess-6.2.7 vs CheloM-1.0.1): 1-0 {White wins by adjudication}
+Started game 78 of 200 (GNUChess-6.2.7 vs CheloM-1.0.1)
+Finished game 77 (CheloM-1.0.1 vs GNUChess-6.2.7): 0-1 {Black wins by adjudication}
+Started game 79 of 200 (CheloM-1.0.1 vs GNUChess-6.2.7)
+Finished game 78 (GNUChess-6.2.7 vs CheloM-1.0.1): 1-0 {White wins by adjudication}
+Started game 80 of 200 (GNUChess-6.2.7 vs CheloM-1.0.1)
+Finished game 79 (CheloM-1.0.1 vs GNUChess-6.2.7): 0-1 {Black wins by adjudication}
+Started game 81 of 200 (CheloM-1.0.1 vs GNUChess-6.2.7)
+Finished game 80 (GNUChess-6.2.7 vs CheloM-1.0.1): 1-0 {White wins by adjudication}
+--------------------------------------------------
+Results of CheloM-1.0.1 vs GNUChess-6.2.7 (10+0.1, 1t - NULL, 16MB, openings.epd):
+Elo: -381.70 +/- 160.16, nElo: -442.25 +/- 76.13
+LOS: 0.00 %, DrawRatio: 12.50 %, PairsRatio: 0.03
+Games: 80, Wins: 7, Losses: 71, Draws: 2, Points: 8.0 (10.00 %)
+Ptnml(0-2): [32, 2, 5, 0, 1], WL/DD Ratio: inf
+--------------------------------------------------
+Started game 82 of 200 (GNUChess-6.2.7 vs CheloM-1.0.1)
+Finished game 82 (GNUChess-6.2.7 vs CheloM-1.0.1): 1-0 {White wins by adjudication}
+Started game 83 of 200 (CheloM-1.0.1 vs GNUChess-6.2.7)
+Finished game 81 (CheloM-1.0.1 vs GNUChess-6.2.7): 1-0 {White wins by adjudication}
+Started game 84 of 200 (GNUChess-6.2.7 vs CheloM-1.0.1)
+Finished game 83 (CheloM-1.0.1 vs GNUChess-6.2.7): 0-1 {Black wins by adjudication}
+Started game 85 of 200 (CheloM-1.0.1 vs GNUChess-6.2.7)
+Finished game 84 (GNUChess-6.2.7 vs CheloM-1.0.1): 0-1 {Black wins by adjudication}
+Started game 86 of 200 (GNUChess-6.2.7 vs CheloM-1.0.1)
+Finished game 85 (CheloM-1.0.1 vs GNUChess-6.2.7): 0-1 {Black wins by adjudication}
+Started game 87 of 200 (CheloM-1.0.1 vs GNUChess-6.2.7)
+Finished game 86 (GNUChess-6.2.7 vs CheloM-1.0.1): 1-0 {White wins by adjudication}
+Started game 88 of 200 (GNUChess-6.2.7 vs CheloM-1.0.1)
+Finished game 87 (CheloM-1.0.1 vs GNUChess-6.2.7): 0-1 {Black mates}
+Started game 89 of 200 (CheloM-1.0.1 vs GNUChess-6.2.7)
+Finished game 88 (GNUChess-6.2.7 vs CheloM-1.0.1): 0-1 {Black wins by adjudication}
+Started game 90 of 200 (GNUChess-6.2.7 vs CheloM-1.0.1)
+Finished game 89 (CheloM-1.0.1 vs GNUChess-6.2.7): 0-1 {Black wins by adjudication}
+Started game 91 of 200 (CheloM-1.0.1 vs GNUChess-6.2.7)
+board_init_list(): illegal position
+Warning; Engine GNUChess-6.2.7 is not responsive
+Warning; Engine GNUChess-6.2.7 is not responsive
+Finished game 91 (CheloM-1.0.1 vs GNUChess-6.2.7): 1-0 {Black disconnects}
+Started game 92 of 200 (GNUChess-6.2.7 vs CheloM-1.0.1)
+board_init_list(): illegal position
+Warning; Engine GNUChess-6.2.7 is not responsive
+Warning; Engine GNUChess-6.2.7 is not responsive
+Finished game 92 (GNUChess-6.2.7 vs CheloM-1.0.1): 0-1 {White disconnects}
+Started game 93 of 200 (CheloM-1.0.1 vs GNUChess-6.2.7)
+Finished game 90 (GNUChess-6.2.7 vs CheloM-1.0.1): 1-0 {White wins by adjudication}
+Started game 94 of 200 (GNUChess-6.2.7 vs CheloM-1.0.1)
+Finished game 93 (CheloM-1.0.1 vs GNUChess-6.2.7): 1-0 {White wins by adjudication}
+Started game 95 of 200 (CheloM-1.0.1 vs GNUChess-6.2.7)
+Finished game 94 (GNUChess-6.2.7 vs CheloM-1.0.1): 1-0 {White wins by adjudication}
+Started game 96 of 200 (GNUChess-6.2.7 vs CheloM-1.0.1)
+Finished game 95 (CheloM-1.0.1 vs GNUChess-6.2.7): 0-1 {Black wins by adjudication}
+Started game 97 of 200 (CheloM-1.0.1 vs GNUChess-6.2.7)
+Finished game 96 (GNUChess-6.2.7 vs CheloM-1.0.1): 1-0 {White wins by adjudication}
+Started game 98 of 200 (GNUChess-6.2.7 vs CheloM-1.0.1)
+Finished game 97 (CheloM-1.0.1 vs GNUChess-6.2.7): 0-1 {Black wins by adjudication}
+Started game 99 of 200 (CheloM-1.0.1 vs GNUChess-6.2.7)
+Finished game 99 (CheloM-1.0.1 vs GNUChess-6.2.7): 0-1 {Black wins by adjudication}
+Started game 100 of 200 (GNUChess-6.2.7 vs CheloM-1.0.1)
+Finished game 98 (GNUChess-6.2.7 vs CheloM-1.0.1): 1-0 {White wins by adjudication}
+Started game 101 of 200 (CheloM-1.0.1 vs GNUChess-6.2.7)
+Finished game 100 (GNUChess-6.2.7 vs CheloM-1.0.1): 1-0 {White wins by adjudication}
+--------------------------------------------------
+Results of CheloM-1.0.1 vs GNUChess-6.2.7 (10+0.1, 1t - NULL, 16MB, openings.epd):
+Elo: -315.35 +/- 113.77, nElo: -339.41 +/- 68.10
+LOS: 0.00 %, DrawRatio: 18.00 %, PairsRatio: 0.05
+Games: 100, Wins: 13, Losses: 85, Draws: 2, Points: 14.0 (14.00 %)
+Ptnml(0-2): [37, 2, 9, 0, 2], WL/DD Ratio: inf
+--------------------------------------------------
+Started game 102 of 200 (GNUChess-6.2.7 vs CheloM-1.0.1)
+Finished game 101 (CheloM-1.0.1 vs GNUChess-6.2.7): 1-0 {White wins by adjudication}
+Started game 103 of 200 (CheloM-1.0.1 vs GNUChess-6.2.7)
+gnuchess: engine.cc:558: void ForwardEngineOutputToUser(): Assertion `nread < BUF_SIZE-1' failed.
+Finished game 103 (CheloM-1.0.1 vs GNUChess-6.2.7): 1-0 {Black disconnects}
+Started game 104 of 200 (GNUChess-6.2.7 vs CheloM-1.0.1)
+Finished game 102 (GNUChess-6.2.7 vs CheloM-1.0.1): 1-0 {White wins by adjudication}
+Started game 105 of 200 (CheloM-1.0.1 vs GNUChess-6.2.7)
+Finished game 104 (GNUChess-6.2.7 vs CheloM-1.0.1): 1-0 {White wins by adjudication}
+Started game 106 of 200 (GNUChess-6.2.7 vs CheloM-1.0.1)
+Finished game 105 (CheloM-1.0.1 vs GNUChess-6.2.7): 0-1 {Black wins by adjudication}
+Started game 107 of 200 (CheloM-1.0.1 vs GNUChess-6.2.7)
+Finished game 106 (GNUChess-6.2.7 vs CheloM-1.0.1): 1-0 {White wins by adjudication}
+Started game 108 of 200 (GNUChess-6.2.7 vs CheloM-1.0.1)
+Finished game 107 (CheloM-1.0.1 vs GNUChess-6.2.7): 0-1 {Black wins by adjudication}
+Started game 109 of 200 (CheloM-1.0.1 vs GNUChess-6.2.7)
+Finished game 108 (GNUChess-6.2.7 vs CheloM-1.0.1): 1-0 {White wins by adjudication}
+Started game 110 of 200 (GNUChess-6.2.7 vs CheloM-1.0.1)
+Finished game 109 (CheloM-1.0.1 vs GNUChess-6.2.7): 0-1 {Black wins by adjudication}
+Started game 111 of 200 (CheloM-1.0.1 vs GNUChess-6.2.7)
+Finished game 110 (GNUChess-6.2.7 vs CheloM-1.0.1): 1-0 {White wins by adjudication}
+Started game 112 of 200 (GNUChess-6.2.7 vs CheloM-1.0.1)
+Finished game 111 (CheloM-1.0.1 vs GNUChess-6.2.7): 0-1 {Black wins by adjudication}
+Started game 113 of 200 (CheloM-1.0.1 vs GNUChess-6.2.7)
+Finished game 112 (GNUChess-6.2.7 vs CheloM-1.0.1): 1-0 {White wins by adjudication}
+Started game 114 of 200 (GNUChess-6.2.7 vs CheloM-1.0.1)
+Finished game 113 (CheloM-1.0.1 vs GNUChess-6.2.7): 0-1 {Black wins by adjudication}
+Started game 115 of 200 (CheloM-1.0.1 vs GNUChess-6.2.7)
+Finished game 114 (GNUChess-6.2.7 vs CheloM-1.0.1): 0-1 {Black wins by adjudication}
+Started game 116 of 200 (GNUChess-6.2.7 vs CheloM-1.0.1)
+Finished game 115 (CheloM-1.0.1 vs GNUChess-6.2.7): 0-1 {Black wins by adjudication}
+Started game 117 of 200 (CheloM-1.0.1 vs GNUChess-6.2.7)
+Finished game 116 (GNUChess-6.2.7 vs CheloM-1.0.1): 1-0 {White wins by adjudication}
+Started game 118 of 200 (GNUChess-6.2.7 vs CheloM-1.0.1)
+Finished game 117 (CheloM-1.0.1 vs GNUChess-6.2.7): 0-1 {Black wins by adjudication}
+Started game 119 of 200 (CheloM-1.0.1 vs GNUChess-6.2.7)
+Finished game 118 (GNUChess-6.2.7 vs CheloM-1.0.1): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 120 of 200 (GNUChess-6.2.7 vs CheloM-1.0.1)
+Finished game 119 (CheloM-1.0.1 vs GNUChess-6.2.7): 1-0 {White wins by adjudication}
+Started game 121 of 200 (CheloM-1.0.1 vs GNUChess-6.2.7)
+Finished game 120 (GNUChess-6.2.7 vs CheloM-1.0.1): 1-0 {White wins by adjudication}
+--------------------------------------------------
+Results of CheloM-1.0.1 vs GNUChess-6.2.7 (10+0.1, 1t - NULL, 16MB, openings.epd):
+Elo: -295.72 +/- 92.16, nElo: -328.59 +/- 62.16
+LOS: 0.00 %, DrawRatio: 21.67 %, PairsRatio: 0.04
+Games: 120, Wins: 17, Losses: 100, Draws: 3, Points: 18.5 (15.42 %)
+Ptnml(0-2): [42, 3, 13, 0, 2], WL/DD Ratio: inf
+--------------------------------------------------
+Started game 122 of 200 (GNUChess-6.2.7 vs CheloM-1.0.1)
+Finished game 121 (CheloM-1.0.1 vs GNUChess-6.2.7): 1-0 {White wins by adjudication}
+Started game 123 of 200 (CheloM-1.0.1 vs GNUChess-6.2.7)
+Finished game 122 (GNUChess-6.2.7 vs CheloM-1.0.1): 1-0 {White wins by adjudication}
+Started game 124 of 200 (GNUChess-6.2.7 vs CheloM-1.0.1)
+Finished game 123 (CheloM-1.0.1 vs GNUChess-6.2.7): 1-0 {White wins by adjudication}
+Started game 125 of 200 (CheloM-1.0.1 vs GNUChess-6.2.7)
+Finished game 124 (GNUChess-6.2.7 vs CheloM-1.0.1): 1-0 {White wins by adjudication}
+Started game 126 of 200 (GNUChess-6.2.7 vs CheloM-1.0.1)
+Finished game 125 (CheloM-1.0.1 vs GNUChess-6.2.7): 0-1 {Black wins by adjudication}
+Started game 127 of 200 (CheloM-1.0.1 vs GNUChess-6.2.7)
+Finished game 126 (GNUChess-6.2.7 vs CheloM-1.0.1): 1-0 {White wins by adjudication}
+Started game 128 of 200 (GNUChess-6.2.7 vs CheloM-1.0.1)
+Finished game 127 (CheloM-1.0.1 vs GNUChess-6.2.7): 0-1 {Black wins by adjudication}
+Started game 129 of 200 (CheloM-1.0.1 vs GNUChess-6.2.7)
+Finished game 128 (GNUChess-6.2.7 vs CheloM-1.0.1): 1-0 {White wins by adjudication}
+Started game 130 of 200 (GNUChess-6.2.7 vs CheloM-1.0.1)
+Finished game 129 (CheloM-1.0.1 vs GNUChess-6.2.7): 0-1 {Black wins by adjudication}
+Started game 131 of 200 (CheloM-1.0.1 vs GNUChess-6.2.7)
+Finished game 130 (GNUChess-6.2.7 vs CheloM-1.0.1): 1-0 {White wins by adjudication}
+Started game 132 of 200 (GNUChess-6.2.7 vs CheloM-1.0.1)
+Finished game 132 (GNUChess-6.2.7 vs CheloM-1.0.1): 1-0 {White wins by adjudication}
+Started game 133 of 200 (CheloM-1.0.1 vs GNUChess-6.2.7)
+Finished game 131 (CheloM-1.0.1 vs GNUChess-6.2.7): 1-0 {White wins by adjudication}
+Started game 134 of 200 (GNUChess-6.2.7 vs CheloM-1.0.1)
+Finished game 133 (CheloM-1.0.1 vs GNUChess-6.2.7): 0-1 {Black wins by adjudication}
+Started game 135 of 200 (CheloM-1.0.1 vs GNUChess-6.2.7)
+Finished game 134 (GNUChess-6.2.7 vs CheloM-1.0.1): 1-0 {White wins by adjudication}
+Started game 136 of 200 (GNUChess-6.2.7 vs CheloM-1.0.1)
+Finished game 135 (CheloM-1.0.1 vs GNUChess-6.2.7): 0-1 {Black wins by adjudication}
+Started game 137 of 200 (CheloM-1.0.1 vs GNUChess-6.2.7)
+Finished game 136 (GNUChess-6.2.7 vs CheloM-1.0.1): 1-0 {White wins by adjudication}
+Started game 138 of 200 (GNUChess-6.2.7 vs CheloM-1.0.1)
+Finished game 137 (CheloM-1.0.1 vs GNUChess-6.2.7): 0-1 {Black wins by adjudication}
+Started game 139 of 200 (CheloM-1.0.1 vs GNUChess-6.2.7)
+Finished game 138 (GNUChess-6.2.7 vs CheloM-1.0.1): 1-0 {White wins by adjudication}
+Started game 140 of 200 (GNUChess-6.2.7 vs CheloM-1.0.1)
+Finished game 139 (CheloM-1.0.1 vs GNUChess-6.2.7): 1-0 {White wins by adjudication}
+Started game 141 of 200 (CheloM-1.0.1 vs GNUChess-6.2.7)
+board_init_list(): illegal position
+Warning; Engine GNUChess-6.2.7 is not responsive
+Warning; Engine GNUChess-6.2.7 is not responsive
+Finished game 141 (CheloM-1.0.1 vs GNUChess-6.2.7): 1-0 {Black disconnects}
+Started game 142 of 200 (GNUChess-6.2.7 vs CheloM-1.0.1)
+board_init_list(): illegal position
+Warning; Engine GNUChess-6.2.7 is not responsive
+Warning; Engine GNUChess-6.2.7 is not responsive
+Finished game 142 (GNUChess-6.2.7 vs CheloM-1.0.1): 0-1 {White disconnects}
+Started game 143 of 200 (CheloM-1.0.1 vs GNUChess-6.2.7)
+Finished game 140 (GNUChess-6.2.7 vs CheloM-1.0.1): 1-0 {White wins by adjudication}
+--------------------------------------------------
+Results of CheloM-1.0.1 vs GNUChess-6.2.7 (10+0.1, 1t - NULL, 16MB, openings.epd):
+Elo: -272.35 +/- 80.71, nElo: -293.79 +/- 57.14
+LOS: 0.00 %, DrawRatio: 23.94 %, PairsRatio: 0.06
+Games: 142, Wins: 23, Losses: 116, Draws: 3, Points: 24.5 (17.25 %)
+Ptnml(0-2): [48, 3, 17, 0, 3], WL/DD Ratio: inf
+--------------------------------------------------
+Started game 144 of 200 (GNUChess-6.2.7 vs CheloM-1.0.1)
+Finished game 143 (CheloM-1.0.1 vs GNUChess-6.2.7): 1-0 {White wins by adjudication}
+Started game 145 of 200 (CheloM-1.0.1 vs GNUChess-6.2.7)
+Finished game 144 (GNUChess-6.2.7 vs CheloM-1.0.1): 1-0 {White wins by adjudication}
+Started game 146 of 200 (GNUChess-6.2.7 vs CheloM-1.0.1)
+Finished game 146 (GNUChess-6.2.7 vs CheloM-1.0.1): 1-0 {White wins by adjudication}
+Started game 147 of 200 (CheloM-1.0.1 vs GNUChess-6.2.7)
+Finished game 145 (CheloM-1.0.1 vs GNUChess-6.2.7): 0-1 {Black wins by adjudication}
+Started game 148 of 200 (GNUChess-6.2.7 vs CheloM-1.0.1)
+Finished game 148 (GNUChess-6.2.7 vs CheloM-1.0.1): 1-0 {White wins by adjudication}
+Started game 149 of 200 (CheloM-1.0.1 vs GNUChess-6.2.7)
+Finished game 147 (CheloM-1.0.1 vs GNUChess-6.2.7): 0-1 {Black wins by adjudication}
+Started game 150 of 200 (GNUChess-6.2.7 vs CheloM-1.0.1)
+Finished game 149 (CheloM-1.0.1 vs GNUChess-6.2.7): 0-1 {Black wins by adjudication}
+Started game 151 of 200 (CheloM-1.0.1 vs GNUChess-6.2.7)
+Finished game 150 (GNUChess-6.2.7 vs CheloM-1.0.1): 1-0 {White wins by adjudication}
+Started game 152 of 200 (GNUChess-6.2.7 vs CheloM-1.0.1)
+Finished game 151 (CheloM-1.0.1 vs GNUChess-6.2.7): 1-0 {White wins by adjudication}
+Started game 153 of 200 (CheloM-1.0.1 vs GNUChess-6.2.7)
+Finished game 152 (GNUChess-6.2.7 vs CheloM-1.0.1): 0-1 {Black wins by adjudication}
+Started game 154 of 200 (GNUChess-6.2.7 vs CheloM-1.0.1)
+Finished game 153 (CheloM-1.0.1 vs GNUChess-6.2.7): 0-1 {Black wins by adjudication}
+Started game 155 of 200 (CheloM-1.0.1 vs GNUChess-6.2.7)
+Finished game 154 (GNUChess-6.2.7 vs CheloM-1.0.1): 1-0 {White wins by adjudication}
+Started game 156 of 200 (GNUChess-6.2.7 vs CheloM-1.0.1)
+Finished game 156 (GNUChess-6.2.7 vs CheloM-1.0.1): 1-0 {White wins by adjudication}
+Started game 157 of 200 (CheloM-1.0.1 vs GNUChess-6.2.7)
+Finished game 155 (CheloM-1.0.1 vs GNUChess-6.2.7): 0-1 {Black wins by adjudication}
+Started game 158 of 200 (GNUChess-6.2.7 vs CheloM-1.0.1)
+Finished game 158 (GNUChess-6.2.7 vs CheloM-1.0.1): 1-0 {White wins by adjudication}
+Started game 159 of 200 (CheloM-1.0.1 vs GNUChess-6.2.7)
+Finished game 157 (CheloM-1.0.1 vs GNUChess-6.2.7): 0-1 {Black wins by adjudication}
+Started game 160 of 200 (GNUChess-6.2.7 vs CheloM-1.0.1)
+Finished game 159 (CheloM-1.0.1 vs GNUChess-6.2.7): 0-1 {Black wins by adjudication}
+Started game 161 of 200 (CheloM-1.0.1 vs GNUChess-6.2.7)
+Finished game 160 (GNUChess-6.2.7 vs CheloM-1.0.1): 1-0 {White wins by adjudication}
+--------------------------------------------------
+Results of CheloM-1.0.1 vs GNUChess-6.2.7 (10+0.1, 1t - NULL, 16MB, openings.epd):
+Elo: -273.15 +/- 78.11, nElo: -286.71 +/- 53.83
+LOS: 0.00 %, DrawRatio: 22.50 %, PairsRatio: 0.07
+Games: 160, Wins: 26, Losses: 131, Draws: 3, Points: 27.5 (17.19 %)
+Ptnml(0-2): [55, 3, 18, 0, 4], WL/DD Ratio: inf
+--------------------------------------------------
+Started game 162 of 200 (GNUChess-6.2.7 vs CheloM-1.0.1)
+Finished game 161 (CheloM-1.0.1 vs GNUChess-6.2.7): 0-1 {Black wins by adjudication}
+Started game 163 of 200 (CheloM-1.0.1 vs GNUChess-6.2.7)
+Finished game 162 (GNUChess-6.2.7 vs CheloM-1.0.1): 1-0 {White wins by adjudication}
+Started game 164 of 200 (GNUChess-6.2.7 vs CheloM-1.0.1)
+Finished game 163 (CheloM-1.0.1 vs GNUChess-6.2.7): 0-1 {Black wins by adjudication}
+Started game 165 of 200 (CheloM-1.0.1 vs GNUChess-6.2.7)
+Finished game 164 (GNUChess-6.2.7 vs CheloM-1.0.1): 1-0 {White wins by adjudication}
+Started game 166 of 200 (GNUChess-6.2.7 vs CheloM-1.0.1)
+Finished game 165 (CheloM-1.0.1 vs GNUChess-6.2.7): 0-1 {Black wins by adjudication}
+Started game 167 of 200 (CheloM-1.0.1 vs GNUChess-6.2.7)
+Finished game 166 (GNUChess-6.2.7 vs CheloM-1.0.1): 1-0 {White wins by adjudication}
+Started game 168 of 200 (GNUChess-6.2.7 vs CheloM-1.0.1)
+Finished game 167 (CheloM-1.0.1 vs GNUChess-6.2.7): 0-1 {Black wins by adjudication}
+Started game 169 of 200 (CheloM-1.0.1 vs GNUChess-6.2.7)
+Finished game 168 (GNUChess-6.2.7 vs CheloM-1.0.1): 1-0 {White wins by adjudication}
+Started game 170 of 200 (GNUChess-6.2.7 vs CheloM-1.0.1)
+Finished game 169 (CheloM-1.0.1 vs GNUChess-6.2.7): 1-0 {White wins by adjudication}
+Started game 171 of 200 (CheloM-1.0.1 vs GNUChess-6.2.7)
+Finished game 170 (GNUChess-6.2.7 vs CheloM-1.0.1): 1-0 {White wins by adjudication}
+Started game 172 of 200 (GNUChess-6.2.7 vs CheloM-1.0.1)
+Finished game 171 (CheloM-1.0.1 vs GNUChess-6.2.7): 0-1 {Black wins by adjudication}
+Started game 173 of 200 (CheloM-1.0.1 vs GNUChess-6.2.7)
+Finished game 172 (GNUChess-6.2.7 vs CheloM-1.0.1): 1-0 {White wins by adjudication}
+Started game 174 of 200 (GNUChess-6.2.7 vs CheloM-1.0.1)
+Finished game 173 (CheloM-1.0.1 vs GNUChess-6.2.7): 0-1 {Black wins by adjudication}
+Started game 175 of 200 (CheloM-1.0.1 vs GNUChess-6.2.7)
+Finished game 174 (GNUChess-6.2.7 vs CheloM-1.0.1): 1-0 {White wins by adjudication}
+Started game 176 of 200 (GNUChess-6.2.7 vs CheloM-1.0.1)
+Finished game 175 (CheloM-1.0.1 vs GNUChess-6.2.7): 1-0 {White wins by adjudication}
+Started game 177 of 200 (CheloM-1.0.1 vs GNUChess-6.2.7)
+Finished game 176 (GNUChess-6.2.7 vs CheloM-1.0.1): 1-0 {White wins by adjudication}
+Started game 178 of 200 (GNUChess-6.2.7 vs CheloM-1.0.1)
+Finished game 177 (CheloM-1.0.1 vs GNUChess-6.2.7): 0-1 {Black wins by adjudication}
+Started game 179 of 200 (CheloM-1.0.1 vs GNUChess-6.2.7)
+Finished game 178 (GNUChess-6.2.7 vs CheloM-1.0.1): 1-0 {White wins by adjudication}
+Started game 180 of 200 (GNUChess-6.2.7 vs CheloM-1.0.1)
+Finished game 179 (CheloM-1.0.1 vs GNUChess-6.2.7): 0-1 {Black wins by adjudication}
+Started game 181 of 200 (CheloM-1.0.1 vs GNUChess-6.2.7)
+Finished game 180 (GNUChess-6.2.7 vs CheloM-1.0.1): 1-0 {White wins by adjudication}
+--------------------------------------------------
+Results of CheloM-1.0.1 vs GNUChess-6.2.7 (10+0.1, 1t - NULL, 16MB, openings.epd):
+Elo: -283.09 +/- 74.43, nElo: -301.07 +/- 50.76
+LOS: 0.00 %, DrawRatio: 22.22 %, PairsRatio: 0.06
+Games: 180, Wins: 28, Losses: 149, Draws: 3, Points: 29.5 (16.39 %)
+Ptnml(0-2): [63, 3, 20, 0, 4], WL/DD Ratio: inf
+--------------------------------------------------
+Started game 182 of 200 (GNUChess-6.2.7 vs CheloM-1.0.1)
+Finished game 181 (CheloM-1.0.1 vs GNUChess-6.2.7): 1-0 {White wins by adjudication}
+Started game 183 of 200 (CheloM-1.0.1 vs GNUChess-6.2.7)
+Finished game 182 (GNUChess-6.2.7 vs CheloM-1.0.1): 1-0 {White wins by adjudication}
+Started game 184 of 200 (GNUChess-6.2.7 vs CheloM-1.0.1)
+Finished game 183 (CheloM-1.0.1 vs GNUChess-6.2.7): 0-1 {Black wins by adjudication}
+Started game 185 of 200 (CheloM-1.0.1 vs GNUChess-6.2.7)
+Finished game 184 (GNUChess-6.2.7 vs CheloM-1.0.1): 1/2-1/2 {Draw by adjudication}
+Started game 186 of 200 (GNUChess-6.2.7 vs CheloM-1.0.1)
+Finished game 185 (CheloM-1.0.1 vs GNUChess-6.2.7): 0-1 {Black wins by adjudication}
+Started game 187 of 200 (CheloM-1.0.1 vs GNUChess-6.2.7)
+Finished game 187 (CheloM-1.0.1 vs GNUChess-6.2.7): 0-1 {Black wins by adjudication}
+Started game 188 of 200 (GNUChess-6.2.7 vs CheloM-1.0.1)
+Finished game 186 (GNUChess-6.2.7 vs CheloM-1.0.1): 1-0 {White wins by adjudication}
+Started game 189 of 200 (CheloM-1.0.1 vs GNUChess-6.2.7)
+Finished game 188 (GNUChess-6.2.7 vs CheloM-1.0.1): 1-0 {White wins by adjudication}
+Started game 190 of 200 (GNUChess-6.2.7 vs CheloM-1.0.1)
+Finished game 189 (CheloM-1.0.1 vs GNUChess-6.2.7): 0-1 {Black wins by adjudication}
+Started game 191 of 200 (CheloM-1.0.1 vs GNUChess-6.2.7)
+board_init_list(): illegal position
+Warning; Engine GNUChess-6.2.7 is not responsive
+Warning; Engine GNUChess-6.2.7 is not responsive
+Finished game 191 (CheloM-1.0.1 vs GNUChess-6.2.7): 1-0 {Black disconnects}
+Started game 192 of 200 (GNUChess-6.2.7 vs CheloM-1.0.1)
+board_init_list(): illegal position
+Warning; Engine GNUChess-6.2.7 is not responsive
+Warning; Engine GNUChess-6.2.7 is not responsive
+Finished game 192 (GNUChess-6.2.7 vs CheloM-1.0.1): 0-1 {White disconnects}
+Started game 193 of 200 (CheloM-1.0.1 vs GNUChess-6.2.7)
+Finished game 190 (GNUChess-6.2.7 vs CheloM-1.0.1): 1-0 {White wins by adjudication}
+Started game 194 of 200 (GNUChess-6.2.7 vs CheloM-1.0.1)
+Finished game 193 (CheloM-1.0.1 vs GNUChess-6.2.7): 0-1 {Black wins by adjudication}
+Started game 195 of 200 (CheloM-1.0.1 vs GNUChess-6.2.7)
+Finished game 194 (GNUChess-6.2.7 vs CheloM-1.0.1): 1-0 {White wins by adjudication}
+Started game 196 of 200 (GNUChess-6.2.7 vs CheloM-1.0.1)
+Finished game 195 (CheloM-1.0.1 vs GNUChess-6.2.7): 0-1 {Black wins by adjudication}
+Started game 197 of 200 (CheloM-1.0.1 vs GNUChess-6.2.7)
+Finished game 196 (GNUChess-6.2.7 vs CheloM-1.0.1): 1-0 {White wins by adjudication}
+Started game 198 of 200 (GNUChess-6.2.7 vs CheloM-1.0.1)
+Finished game 197 (CheloM-1.0.1 vs GNUChess-6.2.7): 0-1 {Black wins by adjudication}
+Started game 199 of 200 (CheloM-1.0.1 vs GNUChess-6.2.7)
+Finished game 199 (CheloM-1.0.1 vs GNUChess-6.2.7): 0-1 {Black wins by adjudication}
+Started game 200 of 200 (GNUChess-6.2.7 vs CheloM-1.0.1)
+Finished game 198 (GNUChess-6.2.7 vs CheloM-1.0.1): 1-0 {White wins by adjudication}
+Finished game 200 (GNUChess-6.2.7 vs CheloM-1.0.1): 1-0 {White wins by adjudication}
+--------------------------------------------------
+Results of CheloM-1.0.1 vs GNUChess-6.2.7 (10+0.1, 1t - NULL, 16MB, openings.epd):
+Elo: -281.68 +/- 71.19, nElo: -295.11 +/- 48.15
+LOS: 0.00 %, DrawRatio: 21.00 %, PairsRatio: 0.07
+Games: 200, Wins: 31, Losses: 165, Draws: 4, Points: 33.0 (16.50 %)
+Ptnml(0-2): [70, 4, 21, 0, 5], WL/DD Ratio: inf
+--------------------------------------------------
+
+Player: GNUChess-6.2.7
+  Timeouts: 0
+  Crashed: 10
+
+Finished match
+Total Time: 00:32:02 (hours:minutes:seconds)
+

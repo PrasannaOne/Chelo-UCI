@@ -1,0 +1,507 @@
+====================================================
+Chelo 1.0.1 (3 MB) vs Toga II (Unhandicapped)
+Games: 200 (100 paired rounds) | TC: 10+0.1 | Concurrency: 2
+Runner: Linux 7.0.0-1020-azure x86_64 | CPU: 2 cores
+====================================================
+Started game 2 of 200 (Toga2 vs Chelo-1.0.1)
+Started game 1 of 200 (Chelo-1.0.1 vs Toga2)
+Finished game 2 (Toga2 vs Chelo-1.0.1): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 3 of 200 (Chelo-1.0.1 vs Toga2)
+Finished game 1 (Chelo-1.0.1 vs Toga2): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 4 of 200 (Toga2 vs Chelo-1.0.1)
+Finished game 3 (Chelo-1.0.1 vs Toga2): 0-1 {Black wins by adjudication}
+Started game 5 of 200 (Chelo-1.0.1 vs Toga2)
+Finished game 4 (Toga2 vs Chelo-1.0.1): 1-0 {White wins by adjudication}
+Started game 6 of 200 (Toga2 vs Chelo-1.0.1)
+Finished game 5 (Chelo-1.0.1 vs Toga2): 0-1 {Black wins by adjudication}
+Started game 7 of 200 (Chelo-1.0.1 vs Toga2)
+Finished game 6 (Toga2 vs Chelo-1.0.1): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 8 of 200 (Toga2 vs Chelo-1.0.1)
+Finished game 7 (Chelo-1.0.1 vs Toga2): 0-1 {Black wins by adjudication}
+Started game 9 of 200 (Chelo-1.0.1 vs Toga2)
+Finished game 8 (Toga2 vs Chelo-1.0.1): 1-0 {White wins by adjudication}
+Started game 10 of 200 (Toga2 vs Chelo-1.0.1)
+Finished game 9 (Chelo-1.0.1 vs Toga2): 0-1 {Black wins by adjudication}
+Started game 11 of 200 (Chelo-1.0.1 vs Toga2)
+Finished game 10 (Toga2 vs Chelo-1.0.1): 1-0 {White wins by adjudication}
+Started game 12 of 200 (Toga2 vs Chelo-1.0.1)
+Finished game 11 (Chelo-1.0.1 vs Toga2): 1-0 {White wins by adjudication}
+Started game 13 of 200 (Chelo-1.0.1 vs Toga2)
+Finished game 12 (Toga2 vs Chelo-1.0.1): 0-1 {Black wins by adjudication}
+Started game 14 of 200 (Toga2 vs Chelo-1.0.1)
+Finished game 13 (Chelo-1.0.1 vs Toga2): 0-1 {Black wins by adjudication}
+Started game 15 of 200 (Chelo-1.0.1 vs Toga2)
+Finished game 14 (Toga2 vs Chelo-1.0.1): 1-0 {White wins by adjudication}
+Started game 16 of 200 (Toga2 vs Chelo-1.0.1)
+Finished game 15 (Chelo-1.0.1 vs Toga2): 0-1 {Black wins by adjudication}
+Started game 17 of 200 (Chelo-1.0.1 vs Toga2)
+Finished game 16 (Toga2 vs Chelo-1.0.1): 1-0 {White wins by adjudication}
+Started game 18 of 200 (Toga2 vs Chelo-1.0.1)
+Finished game 17 (Chelo-1.0.1 vs Toga2): 0-1 {Black wins by adjudication}
+Started game 19 of 200 (Chelo-1.0.1 vs Toga2)
+Finished game 18 (Toga2 vs Chelo-1.0.1): 1-0 {White wins by adjudication}
+Started game 20 of 200 (Toga2 vs Chelo-1.0.1)
+Finished game 19 (Chelo-1.0.1 vs Toga2): 0-1 {Black wins by adjudication}
+Started game 21 of 200 (Chelo-1.0.1 vs Toga2)
+Finished game 20 (Toga2 vs Chelo-1.0.1): 1-0 {White wins by adjudication}
+--------------------------------------------------
+Results of Chelo-1.0.1 vs Toga2 (10+0.1, 1t - NULL, 16MB - 128MB, openings.epd):
+Elo: -269.37 +/- nan, nElo: -251.70 +/- 152.27
+LOS: 0.06 %, DrawRatio: 10.00 %, PairsRatio: 0.12
+Games: 20, Wins: 2, Losses: 15, Draws: 3, Points: 3.5 (17.50 %)
+Ptnml(0-2): [7, 1, 1, 0, 1], WL/DD Ratio: 0.00
+--------------------------------------------------
+Started game 22 of 200 (Toga2 vs Chelo-1.0.1)
+Finished game 21 (Chelo-1.0.1 vs Toga2): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 23 of 200 (Chelo-1.0.1 vs Toga2)
+Finished game 22 (Toga2 vs Chelo-1.0.1): 1-0 {White wins by adjudication}
+Started game 24 of 200 (Toga2 vs Chelo-1.0.1)
+Finished game 23 (Chelo-1.0.1 vs Toga2): 1-0 {White wins by adjudication}
+Started game 25 of 200 (Chelo-1.0.1 vs Toga2)
+Finished game 24 (Toga2 vs Chelo-1.0.1): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 26 of 200 (Toga2 vs Chelo-1.0.1)
+Finished game 25 (Chelo-1.0.1 vs Toga2): 0-1 {Black wins by adjudication}
+Started game 27 of 200 (Chelo-1.0.1 vs Toga2)
+Finished game 26 (Toga2 vs Chelo-1.0.1): 1/2-1/2 {Draw by adjudication}
+Started game 28 of 200 (Toga2 vs Chelo-1.0.1)
+Finished game 27 (Chelo-1.0.1 vs Toga2): 1/2-1/2 {Draw by stalemate}
+Started game 29 of 200 (Chelo-1.0.1 vs Toga2)
+Finished game 29 (Chelo-1.0.1 vs Toga2): 0-1 {Black wins by adjudication}
+Started game 30 of 200 (Toga2 vs Chelo-1.0.1)
+Finished game 28 (Toga2 vs Chelo-1.0.1): 1-0 {White wins by adjudication}
+Started game 31 of 200 (Chelo-1.0.1 vs Toga2)
+Finished game 30 (Toga2 vs Chelo-1.0.1): 1-0 {White wins by adjudication}
+Started game 32 of 200 (Toga2 vs Chelo-1.0.1)
+Finished game 31 (Chelo-1.0.1 vs Toga2): 1-0 {White wins by adjudication}
+Started game 33 of 200 (Chelo-1.0.1 vs Toga2)
+Finished game 32 (Toga2 vs Chelo-1.0.1): 1-0 {White wins by adjudication}
+Started game 34 of 200 (Toga2 vs Chelo-1.0.1)
+Finished game 33 (Chelo-1.0.1 vs Toga2): 0-1 {Black wins by adjudication}
+Started game 35 of 200 (Chelo-1.0.1 vs Toga2)
+Finished game 34 (Toga2 vs Chelo-1.0.1): 1-0 {White wins by adjudication}
+Started game 36 of 200 (Toga2 vs Chelo-1.0.1)
+Finished game 35 (Chelo-1.0.1 vs Toga2): 0-1 {Black wins by adjudication}
+Started game 37 of 200 (Chelo-1.0.1 vs Toga2)
+Finished game 36 (Toga2 vs Chelo-1.0.1): 1-0 {White wins by adjudication}
+Started game 38 of 200 (Toga2 vs Chelo-1.0.1)
+Finished game 37 (Chelo-1.0.1 vs Toga2): 0-1 {Black wins by adjudication}
+Started game 39 of 200 (Chelo-1.0.1 vs Toga2)
+Finished game 38 (Toga2 vs Chelo-1.0.1): 0-1 {Black wins by adjudication}
+Started game 40 of 200 (Toga2 vs Chelo-1.0.1)
+Finished game 39 (Chelo-1.0.1 vs Toga2): 0-1 {Black wins by adjudication}
+Started game 41 of 200 (Chelo-1.0.1 vs Toga2)
+board_init_list(): illegal position
+Warning; Engine Toga2 is not responsive
+Warning; Engine Toga2 is not responsive
+Finished game 41 (Chelo-1.0.1 vs Toga2): 1-0 {Black disconnects}
+Started game 42 of 200 (Toga2 vs Chelo-1.0.1)
+board_init_list(): illegal position
+Warning; Engine Toga2 is not responsive
+Warning; Engine Toga2 is not responsive
+Finished game 42 (Toga2 vs Chelo-1.0.1): 0-1 {White disconnects}
+Started game 43 of 200 (Chelo-1.0.1 vs Toga2)
+Finished game 40 (Toga2 vs Chelo-1.0.1): 1-0 {White wins by adjudication}
+--------------------------------------------------
+Results of Chelo-1.0.1 vs Toga2 (10+0.1, 1t - NULL, 16MB - 128MB, openings.epd):
+Elo: -190.85 +/- 142.74, nElo: -187.64 +/- 105.07
+LOS: 0.02 %, DrawRatio: 14.29 %, PairsRatio: 0.20
+Games: 42, Wins: 7, Losses: 28, Draws: 7, Points: 10.5 (25.00 %)
+Ptnml(0-2): [11, 4, 3, 1, 2], WL/DD Ratio: 2.00
+--------------------------------------------------
+Started game 44 of 200 (Toga2 vs Chelo-1.0.1)
+Finished game 43 (Chelo-1.0.1 vs Toga2): 1-0 {White wins by adjudication}
+Started game 45 of 200 (Chelo-1.0.1 vs Toga2)
+Finished game 44 (Toga2 vs Chelo-1.0.1): 1-0 {White wins by adjudication}
+Started game 46 of 200 (Toga2 vs Chelo-1.0.1)
+Finished game 45 (Chelo-1.0.1 vs Toga2): 0-1 {Black wins by adjudication}
+Started game 47 of 200 (Chelo-1.0.1 vs Toga2)
+Finished game 46 (Toga2 vs Chelo-1.0.1): 1-0 {White wins by adjudication}
+Started game 48 of 200 (Toga2 vs Chelo-1.0.1)
+Finished game 48 (Toga2 vs Chelo-1.0.1): 1-0 {White wins by adjudication}
+Started game 49 of 200 (Chelo-1.0.1 vs Toga2)
+Finished game 47 (Chelo-1.0.1 vs Toga2): 1-0 {White wins by adjudication}
+Started game 50 of 200 (Toga2 vs Chelo-1.0.1)
+Finished game 49 (Chelo-1.0.1 vs Toga2): 0-1 {Black wins by adjudication}
+Started game 51 of 200 (Chelo-1.0.1 vs Toga2)
+Finished game 50 (Toga2 vs Chelo-1.0.1): 1-0 {White wins by adjudication}
+Started game 52 of 200 (Toga2 vs Chelo-1.0.1)
+Finished game 51 (Chelo-1.0.1 vs Toga2): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 53 of 200 (Chelo-1.0.1 vs Toga2)
+Finished game 52 (Toga2 vs Chelo-1.0.1): 1-0 {White wins by adjudication}
+Started game 54 of 200 (Toga2 vs Chelo-1.0.1)
+Finished game 53 (Chelo-1.0.1 vs Toga2): 0-1 {Black wins by adjudication}
+Started game 55 of 200 (Chelo-1.0.1 vs Toga2)
+Finished game 54 (Toga2 vs Chelo-1.0.1): 1-0 {White wins by adjudication}
+Started game 56 of 200 (Toga2 vs Chelo-1.0.1)
+Finished game 56 (Toga2 vs Chelo-1.0.1): 1-0 {White wins by adjudication}
+Started game 57 of 200 (Chelo-1.0.1 vs Toga2)
+Finished game 55 (Chelo-1.0.1 vs Toga2): 1-0 {White wins by adjudication}
+Started game 58 of 200 (Toga2 vs Chelo-1.0.1)
+Finished game 58 (Toga2 vs Chelo-1.0.1): 1-0 {White wins by adjudication}
+Started game 59 of 200 (Chelo-1.0.1 vs Toga2)
+Finished game 57 (Chelo-1.0.1 vs Toga2): 0-1 {Black wins by adjudication}
+Started game 60 of 200 (Toga2 vs Chelo-1.0.1)
+Finished game 59 (Chelo-1.0.1 vs Toga2): 0-1 {Black wins by adjudication}
+Started game 61 of 200 (Chelo-1.0.1 vs Toga2)
+Finished game 60 (Toga2 vs Chelo-1.0.1): 1-0 {White wins by adjudication}
+--------------------------------------------------
+Results of Chelo-1.0.1 vs Toga2 (10+0.1, 1t - NULL, 16MB - 128MB, openings.epd):
+Elo: -206.65 +/- 111.87, nElo: -216.71 +/- 87.91
+LOS: 0.00 %, DrawRatio: 20.00 %, PairsRatio: 0.14
+Games: 60, Wins: 10, Losses: 42, Draws: 8, Points: 14.0 (23.33 %)
+Ptnml(0-2): [16, 5, 6, 1, 2], WL/DD Ratio: 5.00
+--------------------------------------------------
+Started game 62 of 200 (Toga2 vs Chelo-1.0.1)
+Finished game 61 (Chelo-1.0.1 vs Toga2): 1-0 {White wins by adjudication}
+Started game 63 of 200 (Chelo-1.0.1 vs Toga2)
+Finished game 62 (Toga2 vs Chelo-1.0.1): 0-1 {Black wins by adjudication}
+Started game 64 of 200 (Toga2 vs Chelo-1.0.1)
+Finished game 63 (Chelo-1.0.1 vs Toga2): 0-1 {Black wins by adjudication}
+Started game 65 of 200 (Chelo-1.0.1 vs Toga2)
+Finished game 64 (Toga2 vs Chelo-1.0.1): 1/2-1/2 {Draw by insufficient mating material}
+Started game 66 of 200 (Toga2 vs Chelo-1.0.1)
+Finished game 65 (Chelo-1.0.1 vs Toga2): 0-1 {Black wins by adjudication}
+Started game 67 of 200 (Chelo-1.0.1 vs Toga2)
+Finished game 67 (Chelo-1.0.1 vs Toga2): 0-1 {Black wins by adjudication}
+Started game 68 of 200 (Toga2 vs Chelo-1.0.1)
+Finished game 66 (Toga2 vs Chelo-1.0.1): 1-0 {White wins by adjudication}
+Started game 69 of 200 (Chelo-1.0.1 vs Toga2)
+Finished game 69 (Chelo-1.0.1 vs Toga2): 1-0 {White wins by adjudication}
+Started game 70 of 200 (Toga2 vs Chelo-1.0.1)
+Finished game 68 (Toga2 vs Chelo-1.0.1): 1-0 {White wins by adjudication}
+Started game 71 of 200 (Chelo-1.0.1 vs Toga2)
+Finished game 71 (Chelo-1.0.1 vs Toga2): 0-1 {Black wins by adjudication}
+Started game 72 of 200 (Toga2 vs Chelo-1.0.1)
+Finished game 70 (Toga2 vs Chelo-1.0.1): 1-0 {White wins by adjudication}
+Started game 73 of 200 (Chelo-1.0.1 vs Toga2)
+Finished game 72 (Toga2 vs Chelo-1.0.1): 1-0 {White wins by adjudication}
+Started game 74 of 200 (Toga2 vs Chelo-1.0.1)
+Finished game 73 (Chelo-1.0.1 vs Toga2): 0-1 {Black wins by adjudication}
+Started game 75 of 200 (Chelo-1.0.1 vs Toga2)
+Finished game 75 (Chelo-1.0.1 vs Toga2): 0-1 {Black wins by adjudication}
+Started game 76 of 200 (Toga2 vs Chelo-1.0.1)
+Finished game 74 (Toga2 vs Chelo-1.0.1): 1-0 {White wins by adjudication}
+Started game 77 of 200 (Chelo-1.0.1 vs Toga2)
+Finished game 77 (Chelo-1.0.1 vs Toga2): 0-1 {Black wins by adjudication}
+Started game 78 of 200 (Toga2 vs Chelo-1.0.1)
+Finished game 76 (Toga2 vs Chelo-1.0.1): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 79 of 200 (Chelo-1.0.1 vs Toga2)
+Finished game 79 (Chelo-1.0.1 vs Toga2): 0-1 {Black wins by adjudication}
+Started game 80 of 200 (Toga2 vs Chelo-1.0.1)
+Finished game 78 (Toga2 vs Chelo-1.0.1): 1/2-1/2 {Draw by adjudication}
+Started game 81 of 200 (Chelo-1.0.1 vs Toga2)
+Finished game 80 (Toga2 vs Chelo-1.0.1): 1-0 {White wins by adjudication}
+--------------------------------------------------
+Results of Chelo-1.0.1 vs Toga2 (10+0.1, 1t - NULL, 16MB - 128MB, openings.epd):
+Elo: -208.68 +/- 96.19, nElo: -217.87 +/- 76.13
+LOS: 0.00 %, DrawRatio: 17.50 %, PairsRatio: 0.14
+Games: 80, Wins: 13, Losses: 56, Draws: 11, Points: 18.5 (23.12 %)
+Ptnml(0-2): [21, 8, 7, 1, 3], WL/DD Ratio: 6.00
+--------------------------------------------------
+Started game 82 of 200 (Toga2 vs Chelo-1.0.1)
+Finished game 81 (Chelo-1.0.1 vs Toga2): 1-0 {White wins by adjudication}
+Started game 83 of 200 (Chelo-1.0.1 vs Toga2)
+Finished game 82 (Toga2 vs Chelo-1.0.1): 1-0 {White wins by adjudication}
+Started game 84 of 200 (Toga2 vs Chelo-1.0.1)
+Finished game 83 (Chelo-1.0.1 vs Toga2): 0-1 {Black wins by adjudication}
+Started game 85 of 200 (Chelo-1.0.1 vs Toga2)
+Finished game 84 (Toga2 vs Chelo-1.0.1): 1-0 {White wins by adjudication}
+Started game 86 of 200 (Toga2 vs Chelo-1.0.1)
+Finished game 85 (Chelo-1.0.1 vs Toga2): 1-0 {White wins by adjudication}
+Started game 87 of 200 (Chelo-1.0.1 vs Toga2)
+Finished game 86 (Toga2 vs Chelo-1.0.1): 1-0 {White wins by adjudication}
+Started game 88 of 200 (Toga2 vs Chelo-1.0.1)
+Finished game 88 (Toga2 vs Chelo-1.0.1): 1-0 {White wins by adjudication}
+Started game 89 of 200 (Chelo-1.0.1 vs Toga2)
+Finished game 87 (Chelo-1.0.1 vs Toga2): 0-1 {Black wins by adjudication}
+Started game 90 of 200 (Toga2 vs Chelo-1.0.1)
+Finished game 90 (Toga2 vs Chelo-1.0.1): 1-0 {White wins by adjudication}
+Started game 91 of 200 (Chelo-1.0.1 vs Toga2)
+board_init_list(): illegal position
+Warning; Engine Toga2 is not responsive
+Warning; Engine Toga2 is not responsive
+Finished game 91 (Chelo-1.0.1 vs Toga2): 1-0 {Black disconnects}
+Started game 92 of 200 (Toga2 vs Chelo-1.0.1)
+board_init_list(): illegal position
+Warning; Engine Toga2 is not responsive
+Warning; Engine Toga2 is not responsive
+Finished game 92 (Toga2 vs Chelo-1.0.1): 0-1 {White disconnects}
+Started game 93 of 200 (Chelo-1.0.1 vs Toga2)
+Finished game 89 (Chelo-1.0.1 vs Toga2): 1-0 {White wins by adjudication}
+Started game 94 of 200 (Toga2 vs Chelo-1.0.1)
+Finished game 94 (Toga2 vs Chelo-1.0.1): 1-0 {White wins by adjudication}
+Started game 95 of 200 (Chelo-1.0.1 vs Toga2)
+Finished game 93 (Chelo-1.0.1 vs Toga2): 1-0 {White wins by adjudication}
+Started game 96 of 200 (Toga2 vs Chelo-1.0.1)
+Finished game 95 (Chelo-1.0.1 vs Toga2): 0-1 {Black wins by adjudication}
+Started game 97 of 200 (Chelo-1.0.1 vs Toga2)
+Finished game 96 (Toga2 vs Chelo-1.0.1): 1-0 {White wins by adjudication}
+Started game 98 of 200 (Toga2 vs Chelo-1.0.1)
+Finished game 98 (Toga2 vs Chelo-1.0.1): 1-0 {White wins by adjudication}
+Started game 99 of 200 (Chelo-1.0.1 vs Toga2)
+Finished game 97 (Chelo-1.0.1 vs Toga2): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 100 of 200 (Toga2 vs Chelo-1.0.1)
+Finished game 99 (Chelo-1.0.1 vs Toga2): 0-1 {Black wins by adjudication}
+Started game 101 of 200 (Chelo-1.0.1 vs Toga2)
+Finished game 100 (Toga2 vs Chelo-1.0.1): 1/2-1/2 {Draw by 3-fold repetition}
+--------------------------------------------------
+Results of Chelo-1.0.1 vs Toga2 (10+0.1, 1t - NULL, 16MB - 128MB, openings.epd):
+Elo: -186.25 +/- 79.97, nElo: -196.61 +/- 68.10
+LOS: 0.00 %, DrawRatio: 22.00 %, PairsRatio: 0.15
+Games: 100, Wins: 19, Losses: 68, Draws: 13, Points: 25.5 (25.50 %)
+Ptnml(0-2): [24, 10, 11, 1, 4], WL/DD Ratio: 10.00
+--------------------------------------------------
+Started game 102 of 200 (Toga2 vs Chelo-1.0.1)
+Finished game 101 (Chelo-1.0.1 vs Toga2): 0-1 {Black wins by adjudication}
+Started game 103 of 200 (Chelo-1.0.1 vs Toga2)
+Finished game 102 (Toga2 vs Chelo-1.0.1): 1-0 {White wins by adjudication}
+Started game 104 of 200 (Toga2 vs Chelo-1.0.1)
+Finished game 103 (Chelo-1.0.1 vs Toga2): 0-1 {Black wins by adjudication}
+Started game 105 of 200 (Chelo-1.0.1 vs Toga2)
+Finished game 104 (Toga2 vs Chelo-1.0.1): 1-0 {White wins by adjudication}
+Started game 106 of 200 (Toga2 vs Chelo-1.0.1)
+Finished game 105 (Chelo-1.0.1 vs Toga2): 0-1 {Black wins by adjudication}
+Started game 107 of 200 (Chelo-1.0.1 vs Toga2)
+Finished game 106 (Toga2 vs Chelo-1.0.1): 1-0 {White wins by adjudication}
+Started game 108 of 200 (Toga2 vs Chelo-1.0.1)
+Finished game 107 (Chelo-1.0.1 vs Toga2): 1-0 {White wins by adjudication}
+Started game 109 of 200 (Chelo-1.0.1 vs Toga2)
+Finished game 108 (Toga2 vs Chelo-1.0.1): 1-0 {White wins by adjudication}
+Started game 110 of 200 (Toga2 vs Chelo-1.0.1)
+Finished game 110 (Toga2 vs Chelo-1.0.1): 1-0 {White wins by adjudication}
+Started game 111 of 200 (Chelo-1.0.1 vs Toga2)
+Finished game 109 (Chelo-1.0.1 vs Toga2): 1-0 {White wins by adjudication}
+Started game 112 of 200 (Toga2 vs Chelo-1.0.1)
+Finished game 111 (Chelo-1.0.1 vs Toga2): 0-1 {Black wins by adjudication}
+Started game 113 of 200 (Chelo-1.0.1 vs Toga2)
+Finished game 112 (Toga2 vs Chelo-1.0.1): 1-0 {White wins by adjudication}
+Started game 114 of 200 (Toga2 vs Chelo-1.0.1)
+Finished game 113 (Chelo-1.0.1 vs Toga2): 0-1 {Black wins by adjudication}
+Started game 115 of 200 (Chelo-1.0.1 vs Toga2)
+Finished game 114 (Toga2 vs Chelo-1.0.1): 1/2-1/2 {Draw by adjudication}
+Started game 116 of 200 (Toga2 vs Chelo-1.0.1)
+Finished game 115 (Chelo-1.0.1 vs Toga2): 0-1 {Black wins by adjudication}
+Started game 117 of 200 (Chelo-1.0.1 vs Toga2)
+Finished game 116 (Toga2 vs Chelo-1.0.1): 1-0 {White wins by adjudication}
+Started game 118 of 200 (Toga2 vs Chelo-1.0.1)
+Finished game 117 (Chelo-1.0.1 vs Toga2): 0-1 {Black wins by adjudication}
+Started game 119 of 200 (Chelo-1.0.1 vs Toga2)
+Finished game 118 (Toga2 vs Chelo-1.0.1): 1-0 {White wins by adjudication}
+Started game 120 of 200 (Toga2 vs Chelo-1.0.1)
+Finished game 119 (Chelo-1.0.1 vs Toga2): 0-1 {Black wins by adjudication}
+Started game 121 of 200 (Chelo-1.0.1 vs Toga2)
+Finished game 120 (Toga2 vs Chelo-1.0.1): 1-0 {White wins by adjudication}
+--------------------------------------------------
+Results of Chelo-1.0.1 vs Toga2 (10+0.1, 1t - NULL, 16MB - 128MB, openings.epd):
+Elo: -206.65 +/- 74.65, nElo: -221.83 +/- 62.16
+LOS: 0.00 %, DrawRatio: 21.67 %, PairsRatio: 0.12
+Games: 120, Wins: 21, Losses: 85, Draws: 14, Points: 28.0 (23.33 %)
+Ptnml(0-2): [31, 11, 13, 1, 4], WL/DD Ratio: 12.00
+--------------------------------------------------
+Started game 122 of 200 (Toga2 vs Chelo-1.0.1)
+Finished game 122 (Toga2 vs Chelo-1.0.1): 1-0 {White wins by adjudication}
+Started game 123 of 200 (Chelo-1.0.1 vs Toga2)
+Finished game 121 (Chelo-1.0.1 vs Toga2): 1-0 {White wins by adjudication}
+Started game 124 of 200 (Toga2 vs Chelo-1.0.1)
+Finished game 123 (Chelo-1.0.1 vs Toga2): 1-0 {White wins by adjudication}
+Started game 125 of 200 (Chelo-1.0.1 vs Toga2)
+Finished game 124 (Toga2 vs Chelo-1.0.1): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 126 of 200 (Toga2 vs Chelo-1.0.1)
+Finished game 125 (Chelo-1.0.1 vs Toga2): 0-1 {Black wins by adjudication}
+Started game 127 of 200 (Chelo-1.0.1 vs Toga2)
+Finished game 126 (Toga2 vs Chelo-1.0.1): 1-0 {White wins by adjudication}
+Started game 128 of 200 (Toga2 vs Chelo-1.0.1)
+Finished game 127 (Chelo-1.0.1 vs Toga2): 0-1 {Black wins by adjudication}
+Started game 129 of 200 (Chelo-1.0.1 vs Toga2)
+Finished game 128 (Toga2 vs Chelo-1.0.1): 1-0 {White wins by adjudication}
+Started game 130 of 200 (Toga2 vs Chelo-1.0.1)
+Finished game 129 (Chelo-1.0.1 vs Toga2): 0-1 {Black wins by adjudication}
+Started game 131 of 200 (Chelo-1.0.1 vs Toga2)
+Finished game 130 (Toga2 vs Chelo-1.0.1): 1-0 {White wins by adjudication}
+Started game 132 of 200 (Toga2 vs Chelo-1.0.1)
+Finished game 131 (Chelo-1.0.1 vs Toga2): 1-0 {White wins by adjudication}
+Started game 133 of 200 (Chelo-1.0.1 vs Toga2)
+Finished game 132 (Toga2 vs Chelo-1.0.1): 1-0 {White wins by adjudication}
+Started game 134 of 200 (Toga2 vs Chelo-1.0.1)
+Finished game 133 (Chelo-1.0.1 vs Toga2): 1-0 {White wins by adjudication}
+Started game 135 of 200 (Chelo-1.0.1 vs Toga2)
+Finished game 134 (Toga2 vs Chelo-1.0.1): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 136 of 200 (Toga2 vs Chelo-1.0.1)
+Finished game 135 (Chelo-1.0.1 vs Toga2): 1-0 {White wins by adjudication}
+Started game 137 of 200 (Chelo-1.0.1 vs Toga2)
+Finished game 136 (Toga2 vs Chelo-1.0.1): 1-0 {White wins by adjudication}
+Started game 138 of 200 (Toga2 vs Chelo-1.0.1)
+Finished game 138 (Toga2 vs Chelo-1.0.1): 1-0 {White wins by adjudication}
+Started game 139 of 200 (Chelo-1.0.1 vs Toga2)
+Finished game 137 (Chelo-1.0.1 vs Toga2): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 140 of 200 (Toga2 vs Chelo-1.0.1)
+Finished game 139 (Chelo-1.0.1 vs Toga2): 1-0 {White wins by adjudication}
+Started game 141 of 200 (Chelo-1.0.1 vs Toga2)
+board_init_list(): illegal position
+Warning; Engine Toga2 is not responsive
+Warning; Engine Toga2 is not responsive
+Finished game 141 (Chelo-1.0.1 vs Toga2): 1-0 {Black disconnects}
+Started game 142 of 200 (Toga2 vs Chelo-1.0.1)
+board_init_list(): illegal position
+Warning; Engine Toga2 is not responsive
+Warning; Engine Toga2 is not responsive
+Finished game 142 (Toga2 vs Chelo-1.0.1): 0-1 {White disconnects}
+Started game 143 of 200 (Chelo-1.0.1 vs Toga2)
+Finished game 143 (Chelo-1.0.1 vs Toga2): 1-0 {White wins by adjudication}
+Started game 144 of 200 (Toga2 vs Chelo-1.0.1)
+Finished game 140 (Toga2 vs Chelo-1.0.1): 0-1 {Black wins by adjudication}
+--------------------------------------------------
+Results of Chelo-1.0.1 vs Toga2 (10+0.1, 1t - NULL, 16MB - 128MB, openings.epd):
+Elo: -171.79 +/- 66.50, nElo: -176.35 +/- 57.14
+LOS: 0.00 %, DrawRatio: 22.54 %, PairsRatio: 0.20
+Games: 142, Wins: 30, Losses: 95, Draws: 17, Points: 38.5 (27.11 %)
+Ptnml(0-2): [34, 12, 16, 3, 6], WL/DD Ratio: 15.00
+--------------------------------------------------
+Started game 145 of 200 (Chelo-1.0.1 vs Toga2)
+Finished game 144 (Toga2 vs Chelo-1.0.1): 1-0 {White wins by adjudication}
+Started game 146 of 200 (Toga2 vs Chelo-1.0.1)
+Finished game 145 (Chelo-1.0.1 vs Toga2): 0-1 {Black wins by adjudication}
+Started game 147 of 200 (Chelo-1.0.1 vs Toga2)
+Finished game 146 (Toga2 vs Chelo-1.0.1): 1-0 {White wins by adjudication}
+Started game 148 of 200 (Toga2 vs Chelo-1.0.1)
+Finished game 147 (Chelo-1.0.1 vs Toga2): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 149 of 200 (Chelo-1.0.1 vs Toga2)
+Finished game 148 (Toga2 vs Chelo-1.0.1): 1-0 {White wins by adjudication}
+Started game 150 of 200 (Toga2 vs Chelo-1.0.1)
+Finished game 149 (Chelo-1.0.1 vs Toga2): 0-1 {Black wins by adjudication}
+Started game 151 of 200 (Chelo-1.0.1 vs Toga2)
+Finished game 150 (Toga2 vs Chelo-1.0.1): 1-0 {White wins by adjudication}
+Started game 152 of 200 (Toga2 vs Chelo-1.0.1)
+Finished game 151 (Chelo-1.0.1 vs Toga2): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 153 of 200 (Chelo-1.0.1 vs Toga2)
+Finished game 152 (Toga2 vs Chelo-1.0.1): 0-1 {Black wins by adjudication}
+Started game 154 of 200 (Toga2 vs Chelo-1.0.1)
+Finished game 153 (Chelo-1.0.1 vs Toga2): 0-1 {Black wins by adjudication}
+Started game 155 of 200 (Chelo-1.0.1 vs Toga2)
+Finished game 155 (Chelo-1.0.1 vs Toga2): 0-1 {Black wins by adjudication}
+Started game 156 of 200 (Toga2 vs Chelo-1.0.1)
+Finished game 154 (Toga2 vs Chelo-1.0.1): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 157 of 200 (Chelo-1.0.1 vs Toga2)
+Finished game 156 (Toga2 vs Chelo-1.0.1): 1-0 {White wins by adjudication}
+Started game 158 of 200 (Toga2 vs Chelo-1.0.1)
+Finished game 157 (Chelo-1.0.1 vs Toga2): 1-0 {White wins by adjudication}
+Started game 159 of 200 (Chelo-1.0.1 vs Toga2)
+Finished game 158 (Toga2 vs Chelo-1.0.1): 1-0 {White wins by adjudication}
+Started game 160 of 200 (Toga2 vs Chelo-1.0.1)
+Finished game 159 (Chelo-1.0.1 vs Toga2): 0-1 {Black wins by adjudication}
+Started game 161 of 200 (Chelo-1.0.1 vs Toga2)
+Finished game 161 (Chelo-1.0.1 vs Toga2): 1/2-1/2 {Draw by fifty moves rule}
+Started game 162 of 200 (Toga2 vs Chelo-1.0.1)
+Finished game 160 (Toga2 vs Chelo-1.0.1): 1/2-1/2 {Draw by adjudication}
+--------------------------------------------------
+Results of Chelo-1.0.1 vs Toga2 (10+0.1, 1t - NULL, 16MB - 128MB, openings.epd):
+Elo: -171.13 +/- 60.95, nElo: -179.78 +/- 53.83
+LOS: 0.00 %, DrawRatio: 22.50 %, PairsRatio: 0.19
+Games: 160, Wins: 33, Losses: 106, Draws: 21, Points: 43.5 (27.19 %)
+Ptnml(0-2): [37, 15, 18, 4, 6], WL/DD Ratio: 17.00
+--------------------------------------------------
+Started game 163 of 200 (Chelo-1.0.1 vs Toga2)
+Finished game 162 (Toga2 vs Chelo-1.0.1): 1-0 {White wins by adjudication}
+Started game 164 of 200 (Toga2 vs Chelo-1.0.1)
+Finished game 163 (Chelo-1.0.1 vs Toga2): 0-1 {Black wins by adjudication}
+Started game 165 of 200 (Chelo-1.0.1 vs Toga2)
+Finished game 165 (Chelo-1.0.1 vs Toga2): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 166 of 200 (Toga2 vs Chelo-1.0.1)
+Finished game 166 (Toga2 vs Chelo-1.0.1): 1-0 {White wins by adjudication}
+Started game 167 of 200 (Chelo-1.0.1 vs Toga2)
+Finished game 164 (Toga2 vs Chelo-1.0.1): 1/2-1/2 {Draw by fifty moves rule}
+Started game 168 of 200 (Toga2 vs Chelo-1.0.1)
+Finished game 167 (Chelo-1.0.1 vs Toga2): 0-1 {Black wins by adjudication}
+Started game 169 of 200 (Chelo-1.0.1 vs Toga2)
+Finished game 168 (Toga2 vs Chelo-1.0.1): 1-0 {White wins by adjudication}
+Started game 170 of 200 (Toga2 vs Chelo-1.0.1)
+Finished game 169 (Chelo-1.0.1 vs Toga2): 1-0 {White wins by adjudication}
+Started game 171 of 200 (Chelo-1.0.1 vs Toga2)
+Finished game 171 (Chelo-1.0.1 vs Toga2): 0-1 {Black wins by adjudication}
+Started game 172 of 200 (Toga2 vs Chelo-1.0.1)
+Finished game 170 (Toga2 vs Chelo-1.0.1): 1/2-1/2 {Draw by adjudication}
+Started game 173 of 200 (Chelo-1.0.1 vs Toga2)
+Finished game 172 (Toga2 vs Chelo-1.0.1): 1-0 {White wins by adjudication}
+Started game 174 of 200 (Toga2 vs Chelo-1.0.1)
+Finished game 174 (Toga2 vs Chelo-1.0.1): 1-0 {White wins by adjudication}
+Started game 175 of 200 (Chelo-1.0.1 vs Toga2)
+Finished game 173 (Chelo-1.0.1 vs Toga2): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 176 of 200 (Toga2 vs Chelo-1.0.1)
+Finished game 175 (Chelo-1.0.1 vs Toga2): 0-1 {Black wins by adjudication}
+Started game 177 of 200 (Chelo-1.0.1 vs Toga2)
+Finished game 176 (Toga2 vs Chelo-1.0.1): 1-0 {White wins by adjudication}
+Started game 178 of 200 (Toga2 vs Chelo-1.0.1)
+Finished game 177 (Chelo-1.0.1 vs Toga2): 0-1 {Black wins by adjudication}
+Started game 179 of 200 (Chelo-1.0.1 vs Toga2)
+Finished game 178 (Toga2 vs Chelo-1.0.1): 1-0 {White wins by adjudication}
+Started game 180 of 200 (Toga2 vs Chelo-1.0.1)
+Finished game 179 (Chelo-1.0.1 vs Toga2): 0-1 {Black wins by adjudication}
+Started game 181 of 200 (Chelo-1.0.1 vs Toga2)
+Finished game 181 (Chelo-1.0.1 vs Toga2): 1-0 {White wins by adjudication}
+Started game 182 of 200 (Toga2 vs Chelo-1.0.1)
+Finished game 180 (Toga2 vs Chelo-1.0.1): 1-0 {White wins by adjudication}
+--------------------------------------------------
+Results of Chelo-1.0.1 vs Toga2 (10+0.1, 1t - NULL, 16MB - 128MB, openings.epd):
+Elo: -180.70 +/- 57.59, nElo: -192.52 +/- 50.76
+LOS: 0.00 %, DrawRatio: 20.00 %, PairsRatio: 0.18
+Games: 180, Wins: 34, Losses: 120, Draws: 26, Points: 47.0 (26.11 %)
+Ptnml(0-2): [42, 19, 18, 5, 6], WL/DD Ratio: 17.00
+--------------------------------------------------
+Started game 183 of 200 (Chelo-1.0.1 vs Toga2)
+Finished game 182 (Toga2 vs Chelo-1.0.1): 1-0 {White wins by adjudication}
+Started game 184 of 200 (Toga2 vs Chelo-1.0.1)
+Finished game 183 (Chelo-1.0.1 vs Toga2): 0-1 {Black wins by adjudication}
+Started game 185 of 200 (Chelo-1.0.1 vs Toga2)
+Finished game 184 (Toga2 vs Chelo-1.0.1): 1-0 {White wins by adjudication}
+Started game 186 of 200 (Toga2 vs Chelo-1.0.1)
+Finished game 185 (Chelo-1.0.1 vs Toga2): 0-1 {Black wins by adjudication}
+Started game 187 of 200 (Chelo-1.0.1 vs Toga2)
+Finished game 186 (Toga2 vs Chelo-1.0.1): 1-0 {White wins by adjudication}
+Started game 188 of 200 (Toga2 vs Chelo-1.0.1)
+Finished game 187 (Chelo-1.0.1 vs Toga2): 0-1 {Black wins by adjudication}
+Started game 189 of 200 (Chelo-1.0.1 vs Toga2)
+Finished game 188 (Toga2 vs Chelo-1.0.1): 1-0 {White wins by adjudication}
+Started game 190 of 200 (Toga2 vs Chelo-1.0.1)
+Finished game 189 (Chelo-1.0.1 vs Toga2): 0-1 {Black wins by adjudication}
+Started game 191 of 200 (Chelo-1.0.1 vs Toga2)
+board_init_list(): illegal position
+Warning; Engine Toga2 is not responsive
+Warning; Engine Toga2 is not responsive
+Finished game 191 (Chelo-1.0.1 vs Toga2): 1-0 {Black disconnects}
+Started game 192 of 200 (Toga2 vs Chelo-1.0.1)
+board_init_list(): illegal position
+Warning; Engine Toga2 is not responsive
+Warning; Engine Toga2 is not responsive
+Finished game 192 (Toga2 vs Chelo-1.0.1): 0-1 {White disconnects}
+Started game 193 of 200 (Chelo-1.0.1 vs Toga2)
+Finished game 190 (Toga2 vs Chelo-1.0.1): 1-0 {White wins by adjudication}
+Started game 194 of 200 (Toga2 vs Chelo-1.0.1)
+Finished game 194 (Toga2 vs Chelo-1.0.1): 1-0 {White wins by adjudication}
+Started game 195 of 200 (Chelo-1.0.1 vs Toga2)
+Finished game 193 (Chelo-1.0.1 vs Toga2): 0-1 {Black wins by adjudication}
+Started game 196 of 200 (Toga2 vs Chelo-1.0.1)
+Finished game 195 (Chelo-1.0.1 vs Toga2): 0-1 {Black wins by adjudication}
+Started game 197 of 200 (Chelo-1.0.1 vs Toga2)
+Finished game 196 (Toga2 vs Chelo-1.0.1): 1-0 {White wins by adjudication}
+Started game 198 of 200 (Toga2 vs Chelo-1.0.1)
+Finished game 197 (Chelo-1.0.1 vs Toga2): 1-0 {White wins by adjudication}
+Started game 199 of 200 (Chelo-1.0.1 vs Toga2)
+Finished game 198 (Toga2 vs Chelo-1.0.1): 1-0 {White wins by adjudication}
+Started game 200 of 200 (Toga2 vs Chelo-1.0.1)
+Finished game 199 (Chelo-1.0.1 vs Toga2): 0-1 {Black wins by adjudication}
+Finished game 200 (Toga2 vs Chelo-1.0.1): 1-0 {White wins by adjudication}
+--------------------------------------------------
+Results of Chelo-1.0.1 vs Toga2 (10+0.1, 1t - NULL, 16MB - 128MB, openings.epd):
+Elo: -186.25 +/- 56.06, nElo: -195.31 +/- 48.15
+LOS: 0.00 %, DrawRatio: 20.00 %, PairsRatio: 0.18
+Games: 200, Wins: 38, Losses: 136, Draws: 26, Points: 51.0 (25.50 %)
+Ptnml(0-2): [49, 19, 20, 5, 7], WL/DD Ratio: 19.00
+--------------------------------------------------
+
+Player: Toga2
+  Timeouts: 0
+  Crashed: 8
+
+Finished match
+Total Time: 00:34:40 (hours:minutes:seconds)
+
