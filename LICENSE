@@ -1,28 +1,52 @@
-CHELO-UCI FREEWARE BINARY & RATING-LIST LICENSE v1.0
+CHELO-UCI FREEWARE & RATING-LIST LICENSE v1.0
 
-Software: Chelo 1.0 & CheloM 1.0 (Standalone UCI Chess Engines)
-Copyright (c) 2026 Prasanna. All Rights Reserved.
+Software: Chelo 1.0 & CheloM 1.0 (Standalone UCI Chess Engines, Source & Models)
+Copyright (c) 2026 Prasanna Venkatachalam. All Rights Reserved.
 Official UCI repository: https://github.com/PrasannaOne/Chelo-UCI
 Official companion app: https://chelo.in/
 
-1. FREEWARE & RATING-LIST TESTING GRANT
-Subject to this License, Prasanna (the "Author") grants you a worldwide, royalty-free, non-exclusive license to:
-(a) download, install, and run the unmodified Chelo 1.0 and CheloM 1.0 UCI release binaries for personal use, chess analysis, and computer-chess tournaments;
-(b) benchmark, test, and evaluate the engines in any UCI-compatible GUI or match manager (including CuteChess, Arena, BanksiaGUI, Lucas Chess, CCRL, CEGT, SPCC, and TCEC);
-(c) publish tournament games (PGNs), rating estimates, crosstables, and benchmark reports; and
-(d) redistribute or mirror the unmodified official release `.zip` archives on non-commercial chess engine archives or rating-list sites, provided this LICENSE file and attribution to Prasanna (`https://github.com/PrasannaOne/Chelo-UCI`) are preserved intact.
+1. FREEWARE, VERIFICATION & RATING-LIST GRANT
+Subject to this License, Prasanna Venkatachalam (the "Author") grants you a
+worldwide, royalty-free, non-exclusive, non-transferable license to:
+(a) download, install, and run the unmodified Chelo 1.0 and CheloM 1.0 UCI
+    release binaries for personal play, chess analysis, and computer-chess
+    tournaments;
+(b) inspect the published source code in this repository for transparency and
+    compile unmodified builds strictly for personal use or rating-list testing;
+(c) benchmark, test, and evaluate the engines in any UCI-compatible GUI or
+    match manager (including CuteChess, Arena, BanksiaGUI, Lucas Chess, CCRL,
+    CEGT, SPCC, and TCEC);
+(d) publish tournament games (PGNs), rating estimates, crosstables, and
+    benchmark reports; and
+(e) redistribute or host the unmodified official release .zip archives on
+    non-commercial chess engine archives or rating-list sites, provided this
+    LICENSE file and attribution to Prasanna
+    (https://github.com/PrasannaOne/Chelo-UCI) remain intact.
 
 2. RESTRICTIONS
 Without prior written permission from the Author, you may not:
-(a) sell, sublicense, bundle in a paid product, or commercially redistribute the binaries;
-(b) decompile, disassemble, reverse-engineer, or extract the embedded neural network weights (`*.bin`) for reuse, fine-tuning, or distillation into another engine or AI/ML model; or
-(c) misrepresent the origin of the engine or distribute modified binaries under the Chelo or CheloM name.
+(a) sell, sublicense, bundle in a paid product or commercial service, or
+    commercially redistribute the binaries, source code, or model files;
+(b) create or distribute modified builds, forks, or derivative chess engines
+    based on the published source code or binaries;
+(c) extract, convert, fine-tune, or distill the supplied neural network weights
+    (*.bin) or bitbases for reuse in another engine, service, or model; or
+(d) misrepresent the origin of the engine or use the Chelo or CheloM names for
+    unofficial or modified builds.
 
-3. OWNERSHIP & TRADEMARKS
-The Chelo engine, embedded NNUE weights, and Chelo web/mobile companion application are original works authored by Prasanna. All rights not expressly granted above remain reserved by the Author.
+3. OWNERSHIP & RESERVATION OF RIGHTS
+The Chelo engine source code, binaries, neural network weights, and the Chelo
+web and mobile companion application are original works of the Author. All
+rights not expressly granted in Section 1 remain reserved by the Author.
 
 4. NO WARRANTY & LIMITATION OF LIABILITY
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, OR NON-INFRINGEMENT. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER LIABILITY ARISING FROM OR IN CONNECTION WITH THE SOFTWARE OR ITS USE.
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO WARRANTIES OF MERCHANTABILITY, FITNESS
+FOR A PARTICULAR PURPOSE, AND NON-INFRINGEMENT. IN NO EVENT SHALL THE AUTHOR BE
+LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER LIABILITY ARISING FROM OR IN CONNECTION
+WITH THE SOFTWARE OR ITS USE.
 
-5. GOVERNING LAW
-This License is governed by the laws of India. For commercial licensing or inquiries, contact support@chelo.in.
+5. GOVERNING LAW & CONTACT
+This License is governed by the laws of India, and any dispute shall be subject
+to the exclusive jurisdiction of the courts in Salem, Tamil Nadu, India. For
+commercial licensing or permissions, contact support@chelo.in.
