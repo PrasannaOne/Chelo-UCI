@@ -8,7 +8,7 @@ Built from scratch by solo developer **Prasanna** to power [**Chelo (`chelo.in`)
 
 <h2><a href="https://github.com/PrasannaOne/Chelo-UCI/releases/tag/v1.0">⬇ Download UCI Binaries (v1.0)</a></h2>
 
-[**Play Live at chelo.in**](https://chelo.in/) · [**Mirror**](https://chelo.pages.dev/) · [**Benchmarks**](https://chelo.in/benchmarks.html) · [**License**](LICENSE) · [**Built by Prasanna ↗**](https://prasannaone.github.io/)
+[**Play at chelo.in**](https://chelo.in/) · [**Google Play**](https://play.google.com/store/apps/details?id=dev.prasannaone.chelo) · [**CheloFlips**](https://chelo.in/flips/) · [**Benchmarks**](https://chelo.in/benchmarks) · [**Discord**](https://discord.gg/JCm6Jc2TnZ) · [**License**](LICENSE) · [**Built by Prasanna ↗**](https://prasannaone.github.io/)
 
 <br>
 
@@ -62,10 +62,14 @@ Standalone **Windows (`x86_64`)** and **Linux (`x86_64`)** UCI releases for **Cu
 
 ## About the Chelo Companion App (`chelo.in`)
 
-`Chelo 1.0` and `CheloM 1.0` were built to power [**Chelo**](https://chelo.in/) — a zero-ad, offline-first chess companion PWA and Android app (~5 MB total with offline engine, 18,000 puzzles, and 2,439 openings) that starts at 200 Elo and grows with you across sparring, offline Game Review, Puzzles, Study Lab, and Live WebRTC PvP.
+`Chelo 1.0` and `CheloM 1.0` power [**Chelo**](https://chelo.in/) — an ad-free, offline-first chess companion for web and Android that starts at beginner strength and grows with you across sparring, offline Game Review, puzzles, openings, Study Lab, Live WebRTC PvP, and community visual/audio mod packs on [**CheloFlips**](https://chelo.in/flips/).
+
+* **Web App:** [chelo.in](https://chelo.in/) · [Explore](https://chelo.in/explore) · [Game Review](https://chelo.in/review) · [CheloFlips](https://chelo.in/flips/)
+* **Android:** [Google Play](https://play.google.com/store/apps/details?id=dev.prasannaone.chelo)
+* **Community & Modding:** [Discord](https://discord.gg/JCm6Jc2TnZ) · [Mod Pack Spec](https://chelo.in/pack.md)
 
 <div align="center">
-<img src="docs/screenshots/chelo-screenshots.jpg" alt="Chelo App Screenshots — Main Board, Companion Personality, Offline Review, 18,000 Puzzles, 2,439 Openings, and Settings" width="820" />
+<img src="docs/screenshots/chelo-screenshots.jpg" alt="Chelo App Screenshots — Main Board, Companion Personality, Offline Review, Puzzles, Openings, and Settings" width="820" />
 </div>
 
 ---
@@ -73,6 +77,7 @@ Standalone **Windows (`x86_64`)** and **Linux (`x86_64`)** UCI releases for **Cu
 ## License & Contact
 
 * **UCI Engine License:** Freeware for personal play, GUI analysis, rating-list testing (CCRL / CEGT / SPCC / TCEC), and non-commercial redistribution of unmodified release archives. See [`LICENSE`](LICENSE) for full terms.
-* **Play Online / Mobile:** [chelo.in](https://chelo.in/) (mirror: [chelo.pages.dev](https://chelo.pages.dev/))
-* **Creator:** [Prasanna](https://prasannaone.github.io/) · `PrasannaOneRV@gmail.com`
-* **Terms & Privacy:** [Terms of Service](https://chelo.in/terms.html) · [Privacy Policy](https://chelo.in/privacy.html)
+* **Play Online / Mobile:** [chelo.in](https://chelo.in/) · [Google Play](https://play.google.com/store/apps/details?id=dev.prasannaone.chelo)
+* **Community & Support:** [Discord](https://discord.gg/JCm6Jc2TnZ) · [Ko-fi](https://ko-fi.com/PrasannaOne)
+* **Creator:** [Prasanna](https://prasannaone.github.io/) · [support@chelo.in](mailto:support@chelo.in)
+* **Terms & Privacy:** [Terms of Service](https://chelo.in/terms) · [Privacy Policy](https://chelo.in/privacy)
